@@ -11,15 +11,15 @@ ENGINE  ?= $(shell command -v podman 2>/dev/null || command -v docker 2>/dev/nul
 IMAGE   := ghcr.io/actions/jekyll-build-pages:v1.0.13
 
 # Optional arguments:
-#   VENDOR=id     limit links/photos to one vendor (required for catalog)
+#   VENDOR=id     limit links/photos/changes to one vendor (required for catalog)
 #   MAX_AGE=days  links: skip tools checked more recently (default 7; 0 = all)
 #   REFRESH=1     photos: also re-check listings that already have a photo
-#   DRY=1         links/photos/geocode: report only, don't write files
+#   DRY=1         links/photos/changes/geocode: report only, don't write files
 WRITE   := $(if $(DRY),,--write)
 VFLAG   := $(if $(VENDOR),--vendor $(VENDOR))
 
 .DEFAULT_GOAL := help
-.PHONY: help validate build serve check links photos catalog geocode types update
+.PHONY: help validate build serve check links photos catalog changes geocode types update
 
 help: ## List the tasks
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  make %-10s %s\n", $$1, $$2}'
@@ -49,6 +49,9 @@ photos: ## Link seller photos for listings that lack one
 catalog: ## List a vendor's products and whether they're indexed (VENDOR=id)
 	@test -n "$(VENDOR)" || { echo "usage: make catalog VENDOR=<vendor id>"; exit 1; }
 	$(ARCHIVE) catalog $(VENDOR)
+
+changes: ## Show which vendors list something new since the last run
+	$(ARCHIVE) changes $(VFLAG) $(WRITE)
 
 geocode: ## Add map coordinates for makers and shops with a location
 	$(ARCHIVE) geocode $(WRITE)

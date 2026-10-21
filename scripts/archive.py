@@ -5,6 +5,8 @@
     python3 scripts/archive.py links [--vendor ID] [--max-age DAYS] [--write]
                                                      # check buy links not checked in the last week
     python3 scripts/archive.py catalog VENDOR_ID     # list a vendor's in-crawl products (Shopify, WooCommerce, Squarespace)
+    python3 scripts/archive.py changes [--vendor ID] [--write]
+                                                     # which vendors' crawl pages list something new since last time
     python3 scripts/archive.py photos [--write]      # link each listing to the seller's own product image
                                                      # (pages with no photo are skipped for 30 days)
     python3 scripts/archive.py geocode [--write]     # town-level map coordinates for makers with a location
@@ -15,6 +17,7 @@ Used by the update-archive skill (.claude/skills/update-archive/SKILL.md). Needs
 import argparse
 import datetime
 import fcntl
+import hashlib
 import html
 import json
 import re
@@ -86,14 +89,16 @@ def pace(url):
         f.write(str(time.time()))
 
 
-def fetch(url, timeout=20, tries=5):
-    """GET a URL, waiting and retrying when the site rate-limits us (429)."""
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+def fetch(url, timeout=20, tries=5, headers=None):
+    """GET a URL, waiting and retrying when the site rate-limits us (429).
+
+    Returns (status, final url, body, response headers)."""
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*", **(headers or {})})
     for attempt in range(tries):
         pace(url)
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                return r.status, r.geturl(), r.read()
+                return r.status, r.geturl(), r.read(), r.headers
         except urllib.error.HTTPError as e:
             if e.code != 429 or attempt == tries - 1:
                 raise
@@ -104,7 +109,7 @@ def fetch(url, timeout=20, tries=5):
 
 def status(url):
     try:
-        code, final, _ = fetch(url)
+        code, final = fetch(url)[:2]
         return code, final
     except urllib.error.HTTPError as e:
         return e.code, url
@@ -289,8 +294,13 @@ def text(markup):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
 
 
+# Bodies `changes` already downloaded, so a reader's first request doesn't fetch them again.
+_prefetched = {}
+
+
 def get_json(url):
-    return json.loads(fetch(url)[2])
+    body = _prefetched.pop(url, None)
+    return json.loads(body if body is not None else fetch(url)[2])
 
 
 _shopify = {}
@@ -449,6 +459,116 @@ def cmd_catalog(args):
         if p["options"]:
             print(f"   options: {p['options']}")
         print(f"   {p['desc'][:900] or '(no description on the vendor page)'}\n")
+    return 0
+
+
+# What each crawl page listed last time, so `changes` can say which vendors have new items
+# without anyone re-reading every catalog. Keyed by crawl URL.
+CRAWL_STATE = ROOT / "scripts" / "crawl-state.json"
+
+
+def first_request(v, crawl_url):
+    """The URL whose ETag stands for this crawl page: the first request its reader makes."""
+    origin = "{0.scheme}://{0.netloc}".format(urlparse(crawl_url))
+    return {
+        "shopify": f"{crawl_url.rstrip('/')}/products.json?limit=250&page=1",
+        "woocommerce": f"{origin}/wp-json/wc/store/v1/products?per_page=100&page=1",
+        "squarespace": f"{crawl_url}?format=json",
+        "bigcommerce": f"{origin}/xmlsitemap.php?type=products&page=1",
+    }.get(v.get("platform"), crawl_url)
+
+
+def page_items(page, base):
+    """Same-site links on an HTML page ({url: link text}), or the URLs in a sitemap."""
+    body = re.sub(r"<(script|style|noscript|svg)\b.*?</\1>|<!--.*?-->", " ", page, flags=re.S | re.I)
+    host = urlparse(base).netloc
+    items = {}
+    for href, label in re.findall(r'<a\b[^>]*href="([^"#]+)"[^>]*>(.*?)</a>', body, flags=re.S | re.I):
+        url = urllib.parse.urljoin(base, html.unescape(href))
+        if urlparse(url).netloc == host and url.rstrip("/") != base.rstrip("/"):
+            items.setdefault(url, text(label))
+    if not items:
+        items = {html.unescape(u): "" for u in re.findall(r"<loc>([^<]+)</loc>", body)}
+    return items, hashlib.sha1(text(body).encode()).hexdigest()[:12]
+
+
+def check_crawl_page(v, crawl_url, old):
+    """Compare one crawl page with what it listed last time. Returns (state, report lines)."""
+    url = first_request(v, crawl_url)
+    headers = {}
+    if old.get("etag"):
+        headers["If-None-Match"] = old["etag"]
+    elif old.get("modified"):
+        headers["If-Modified-Since"] = old["modified"]
+    try:
+        _, _, body, resp = fetch(url, headers=headers)
+    except urllib.error.HTTPError as e:
+        if e.code == 304:
+            return {**old, "checked": TODAY.isoformat()}, None
+        return old, [f"couldn't read {crawl_url}: HTTP {e.code}"]
+    except Exception as e:  # DNS, timeout, TLS
+        return old, [f"couldn't read {crawl_url}: {type(e).__name__}"]
+
+    new = {"etag": resp.get("ETag"), "modified": resp.get("Last-Modified"), "checked": TODAY.isoformat()}
+    reader = READERS.get(v.get("platform"))
+    try:
+        if v.get("platform") == "bigcommerce":  # its reader opens every product page; the sitemap is enough
+            new["items"], _ = page_items(body.decode("utf8", "ignore"), url)
+        elif reader:
+            _prefetched[url] = body
+            new["items"] = {p["url"]: p["title"].strip() for p in reader(v, crawl_url)}
+        else:
+            new["items"], new["text"] = page_items(body.decode("utf8", "ignore"), crawl_url)
+    except Exception as e:  # one broken page shouldn't stop the rest
+        _prefetched.pop(url, None)
+        return old, [f"couldn't read {crawl_url}: {e}"]
+    new = {k: val for k, val in new.items() if val is not None}
+
+    if "items" not in old:
+        return new, [f"first check of {crawl_url}: recorded {len(new['items'])} items"]
+    added = {u: t for u, t in new["items"].items() if u not in old["items"]}
+    gone = {u: t for u, t in old["items"].items() if u not in new["items"]}
+    lines = [f"+ {t or '(no link text)'}  {u}" for u, t in added.items()]
+    lines += [f"- {t or '(no link text)'}  {u}" for u, t in gone.items()]
+    if not lines and new.get("text") != old.get("text"):
+        lines = [f"page text changed, same links: {crawl_url}"]
+    return new, lines or None
+
+
+def cmd_changes(args):
+    """Which vendors' crawl pages list something new since the last run."""
+    tools, _, _, vendors = load()
+    state = json.loads(CRAWL_STATE.read_text()) if CRAWL_STATE.exists() else {}
+    indexed = {b["url"].rstrip("/") for t in tools.values() for b in t.get("buy") or []}
+    todo = [v for v in vendors if v.get("crawl") and (not args.vendor or v["id"] == args.vendor)]
+    if args.vendor and not todo:
+        sys.exit(f"no vendor '{args.vendor}' with crawl pages in _data/vendors.yml")
+
+    def run(v):
+        out = []
+        for c in v["crawl"]:
+            state[c], lines = check_crawl_page(v, c, state.get(c, {}))
+            out += lines or []
+        return v, out
+
+    with ThreadPoolExecutor(8) as ex:  # fetch() still spaces out requests to each site
+        results = list(ex.map(run, todo))
+    changed = 0
+    for v, lines in results:
+        if not lines:
+            continue
+        changed += 1
+        print(f"## {v['name']} ({v['id']})")
+        for line in lines:
+            new_link = line.startswith("+ ") and line.rsplit("  ", 1)[-1].rstrip("/") not in indexed
+            print(f"   {line}" + ("  [not indexed]" if new_link else ""))
+        print()
+    print(f"{changed}/{len(results)} vendors changed since the last check"
+          + ("" if args.write else " (dry run; pass --write to save)"))
+    if args.write:
+        live = {c for v in vendors for c in v.get("crawl") or []}
+        state = {c: s for c, s in sorted(state.items()) if c in live}  # drop pages no longer crawled
+        CRAWL_STATE.write_text(json.dumps(state, indent=1, ensure_ascii=False) + "\n")
     return 0
 
 
@@ -709,6 +829,9 @@ def main():
     p.add_argument("-v", "--verbose", action="store_true", help="also print links that are ok")
     p = sub.add_parser("catalog")
     p.add_argument("vendor", help="vendor id from _data/vendors.yml")
+    p = sub.add_parser("changes")
+    p.add_argument("--vendor", help="only this vendor id")
+    p.add_argument("--write", action="store_true", help="save what each page lists now (default is a dry run)")
     p = sub.add_parser("photos")
     p.add_argument("--vendor", help="only use this vendor's pages")
     p.add_argument("--refresh", action="store_true", help="also re-check listings that already have a photo")
@@ -719,7 +842,7 @@ def main():
     p.add_argument("--refresh", action="store_true", help="redo makers that already have coords")
     p.add_argument("--write", action="store_true", help="save changes (default is a dry run)")
     args = ap.parse_args()
-    return {"validate": cmd_validate, "links": cmd_links, "catalog": cmd_catalog, "photos": cmd_photos,
+    return {"validate": cmd_validate, "links": cmd_links, "catalog": cmd_catalog, "changes": cmd_changes, "photos": cmd_photos,
             "geocode": cmd_geocode, "types": cmd_types}[args.cmd](args)
 
 

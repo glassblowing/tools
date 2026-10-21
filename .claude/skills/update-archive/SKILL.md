@@ -22,8 +22,8 @@ The archive is a catalog, not a store. Its value is that it's accurate and trust
 | `_data/vendors.yml` | Every shop, with its crawl pages, scope, and notes. The source of truth for vendors. |
 | `_tools/*.md` | One file per tool. The format is in `CONTRIBUTING.md`. |
 | `_makers/*.md`, `_tool_categories/*.md` | Makers and categories that tools reference by filename. |
-| `Makefile` | How to run everything below: `make validate`, `make links`, `make photos`, `make catalog VENDOR=id`, `make geocode`, `make check` (validate + build), `make serve` (local preview). `make` alone lists the tasks and options. |
-| `scripts/archive.py` | What the make targets call: `validate`, `links [--vendor ID] [--max-age DAYS] [--write]`, `catalog VENDOR_ID` (Shopify, WooCommerce, Squarespace), `photos [--vendor ID] [--refresh] [--write]`. |
+| `Makefile` | How to run everything below: `make validate`, `make links`, `make photos`, `make changes`, `make catalog VENDOR=id`, `make geocode`, `make check` (validate + build), `make serve` (local preview). `make` alone lists the tasks and options. |
+| `scripts/archive.py` | What the make targets call: `validate`, `links [--vendor ID] [--max-age DAYS] [--write]`, `changes [--vendor ID] [--write]`, `catalog VENDOR_ID` (Shopify, WooCommerce, Squarespace), `photos [--vendor ID] [--refresh] [--write]`. |
 
 ## What to run
 
@@ -58,11 +58,13 @@ For each result that isn't `ok`:
 
 `make links` skips tools checked in the last 7 days (`MAX_AGE=0` checks everything) and prints only the links that aren't `ok`. Shopify links are answered from each store's `/products.json` listing (250 products a request), so only unlisted products cost a page load. It sets `last_checked` to today on tools whose links all returned `ok`; don't set it by hand.
 
-Run one network task (`links`, `photos`, `catalog`, `geocode`) at a time. Requests to the same site are spaced through a shared lock, so parallel runs don't speed anything up.
+Run one network task (`links`, `photos`, `changes`, `catalog`, `geocode`) at a time. Requests to the same site are spaced through a shared lock, so parallel runs don't speed anything up.
 
 ### 3. Find new tools
 
-For each vendor with `crawl` pages:
+Start with `make changes`. It compares each crawl page with what it listed last run (saved in `scripts/crawl-state.json`), asking with the page's ETag or Last-Modified date first so unchanged pages cost no download. It prints only vendors with something new: `+` items (marked `[not indexed]` when no listing links them), `-` items that are gone, `page text changed, same links` for plain HTML pages whose items have no links of their own (e.g. Correll), and `first check` for pages it hasn't seen. Only those vendors need the steps below; skip the rest. A `-` item is a hint for step 2, not a reason to remove a listing.
+
+For each vendor `make changes` reported:
 
 - `platform: shopify | woocommerce | squarespace`: run `make catalog VENDOR=<id>`. It prints every product in the crawl pages with its description and options, and whether it's already indexed. "(no description on the vendor page)" is a real result, not a failure. Write a minimal summary from the name and options, and don't invent details.
 - Anything else: read each crawl page with WebFetch (or curl), then the product pages it links to.
