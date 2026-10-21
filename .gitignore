@@ -5,3 +5,6 @@ vendor/
 .bundle/
 Gemfile.lock
 __pycache__/
+
+# Local secrets (direnv)
+.envrc
