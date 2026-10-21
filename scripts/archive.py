@@ -535,6 +535,43 @@ def check_crawl_page(v, crawl_url, old):
     return new, lines or None
 
 
+def shopify_store_unchanged(v, old):
+    """Whether a Shopify store's whole product list is unchanged, from each page's ETag.
+
+    Shopify paces every store through one slot, so this costs one request per 250 products
+    instead of one per crawl page. It stops at the first changed page. It can miss an existing
+    product moved into a crawled collection; anything new to the store changes a page.
+    Returns (unchanged, state); unchanged is None when checking collections is cheaper anyway."""
+    origin = "{0.scheme}://{0.netloc}".format(urlparse(v["url"]))
+    etags = list(old.get("etags", []))
+    if len(etags) >= len(v["crawl"]):
+        return None, old
+    page_url = f"{origin}/products.json?limit=250&page={{}}"
+    try:
+        if not etags:  # first check: record every page's ETag, then compare collections as usual
+            while True:
+                _, _, body, resp = fetch(page_url.format(len(etags) + 1))
+                etags.append(resp.get("ETag") or "")
+                if len(json.loads(body)["products"]) < 250:
+                    return False, {"etags": etags, "checked": TODAY.isoformat()}
+        for i, etag in enumerate(etags):
+            try:
+                _, _, _, resp = fetch(page_url.format(i + 1), headers={"If-None-Match": etag} if etag else {})
+            except urllib.error.HTTPError as e:
+                if e.code == 304:
+                    continue
+                raise
+            etags[i] = resp.get("ETag") or ""
+            return False, {"etags": etags, "checked": TODAY.isoformat()}
+    except Exception:  # fall back to checking each collection
+        return False, old
+    return True, {**old, "checked": TODAY.isoformat()}
+
+
+def store_key(v):
+    return "{0.scheme}://{0.netloc}/products.json".format(urlparse(v["url"]))
+
+
 def cmd_changes(args):
     """Which vendors' crawl pages list something new since the last run."""
     tools, _, _, vendors = load()
@@ -546,6 +583,12 @@ def cmd_changes(args):
 
     def run(v):
         out = []
+        if v.get("platform") == "shopify":
+            unchanged, state[store_key(v)] = shopify_store_unchanged(v, state.get(store_key(v), {}))
+            if unchanged and all("items" in state.get(c, {}) for c in v["crawl"]):
+                for c in v["crawl"]:
+                    state[c] = {**state[c], "checked": TODAY.isoformat()}
+                return v, out
         for c in v["crawl"]:
             state[c], lines = check_crawl_page(v, c, state.get(c, {}))
             out += lines or []
@@ -567,6 +610,7 @@ def cmd_changes(args):
           + ("" if args.write else " (dry run; pass --write to save)"))
     if args.write:
         live = {c for v in vendors for c in v.get("crawl") or []}
+        live |= {store_key(v) for v in vendors if v.get("platform") == "shopify" and v.get("crawl")}
         state = {c: s for c, s in sorted(state.items()) if c in live}  # drop pages no longer crawled
         CRAWL_STATE.write_text(json.dumps(state, indent=1, ensure_ascii=False) + "\n")
     return 0

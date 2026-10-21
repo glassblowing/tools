@@ -46,6 +46,12 @@
    "https://ennionglasstools.com/products/ivan-s-pig-stickers": "Ivan’s pig stickers- steel blades"
   }
  },
+ "https://ennionglasstools.com/products.json": {
+  "etags": [
+   "W/\"page_cache:66462286019:ProductListController:0c88c46b02d69bfed135a3fdd5da4bf1\""
+  ],
+  "checked": "2026-10-20"
+ },
  "https://essemce.se/onewebmedia/Essemce%20Pricelist.pdf": {
   "etag": "\"37f0a-654fd4ed556ad\"",
   "modified": "Wed, 24 Jun 2026 10:26:26 GMT",
@@ -2360,6 +2366,18 @@
    "https://hotglasscolor.com/products/swedish-oval-block-lv-20-cm": "Leviathan GlassWorks Swedish Oval Block, 20 cm"
   }
  },
+ "https://hotglasscolor.com/products.json": {
+  "etags": [
+   "W/\"page_cache:83338952997:ProductListController:c2da88f2acc2020097336658604d6775\"",
+   "W/\"page_cache:83338952997:ProductListController:33d918557ecee858c701ff34788856d0\"",
+   "W/\"page_cache:83338952997:ProductListController:c60cd1faf04e09088663edcfe502beb8\"",
+   "W/\"page_cache:83338952997:ProductListController:0b8207ceed036808d83b1c2c3fbf0579\"",
+   "W/\"page_cache:83338952997:ProductListController:10ac0a934989b2f543d47fcd55fe7a57\"",
+   "W/\"page_cache:83338952997:ProductListController:3ab300498b42c196f85d8cf236a456f5\"",
+   "W/\"page_cache:83338952997:ProductListController:ced3d8739d89e7d49452075af41ab221\""
+  ],
+  "checked": "2026-10-20"
+ },
  "https://jakobssonsweden.com/molds-and-tools-for-hot-glassblowing/blowing-pipes-and-punties/": {
   "modified": "Tue, 20 Oct 2026 20:21:53 GMT",
   "checked": "2026-10-20",
@@ -2528,6 +2546,12 @@
    "https://jasenjohnsenglasstools.com/products/small-jack-tweezers": "Small Jack Tweezers",
    "https://jasenjohnsenglasstools.com/products/large-jack-tweezers": "Large Jack Tweezers"
   }
+ },
+ "https://jasenjohnsenglasstools.com/products.json": {
+  "etags": [
+   "W/\"page_cache:62604247272:ProductListController:194423213d35c5e73a75581397b802dd\""
+  ],
+  "checked": "2026-10-20"
  },
  "https://lakewpgglassworks.ca/tools": {
   "etag": "W/\"f57dd85d673f999ae3899df7c12bdfc7--gzip\"",
@@ -2728,6 +2752,12 @@
    "https://leviathanglassworks.com/products/superior-stamp-or-brand-3": "Superior Stamp or Brand, up to 3\"",
    "https://leviathanglassworks.com/products/copy-of-superior-stamp-or-brand-4": "Superior Stamp or Brand, up to 4\""
   }
+ },
+ "https://leviathanglassworks.com/products.json": {
+  "etags": [
+   "W/\"page_cache:26629537901:ProductListController:68eab65540f94cb9ba7b7165a6f0d4dc\""
+  ],
+  "checked": "2026-10-20"
  },
  "https://marukotools.com/cup-jacks.html": {
   "checked": "2026-10-20",
@@ -3089,6 +3119,12 @@
    "https://spiralarts.com/products/tong-socks": "Tong Covers",
    "https://spiralarts.com/products/pocket-inflator": "Pocket Inflator"
   }
+ },
+ "https://spiralarts.com/products.json": {
+  "etags": [
+   "W/\"page_cache:9497986:ProductListController:9216f042ee2ee8fd7c225bb874fed930\""
+  ],
+  "checked": "2026-10-20"
  },
  "https://store17682472.company.site/sitemap.xml": {
   "checked": "2026-10-20",
@@ -5585,6 +5621,14 @@
    "https://www.protostamps.com/products/copy-of-reticello-stamp-30mm": "Nautilus Stamp 30mm",
    "https://www.protostamps.com/products/50mm-retticello-price-includes-shipping": "2in Retticello Price Includes Shipping"
   }
+ },
+ "https://www.protostamps.com/products.json": {
+  "etags": [
+   "W/\"page_cache:60503884003:ProductListController:bfbd4fac3f57069fbcf5cc2c9e166d05\"",
+   "W/\"page_cache:60503884003:ProductListController:32921ac504f69547d2866e6051b20011\"",
+   "W/\"page_cache:60503884003:ProductListController:1b0029f60543f357a95bb427022d7622\""
+  ],
+  "checked": "2026-10-20"
  },
  "https://www.toolsforglass.com/Crimps-And-Prunts.html": {
   "modified": "Thu, 11 Jun 2026 15:32:34 GMT",

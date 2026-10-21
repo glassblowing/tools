@@ -62,7 +62,7 @@ Run one network task (`links`, `photos`, `changes`, `catalog`, `geocode`) at a t
 
 ### 3. Find new tools
 
-Start with `make changes`. It compares each crawl page with what it listed last run (saved in `scripts/crawl-state.json`), asking with the page's ETag or Last-Modified date first so unchanged pages cost no download. It prints only vendors with something new: `+` items (marked `[not indexed]` when no listing links them), `-` items that are gone, `page text changed, same links` for plain HTML pages whose items have no links of their own (e.g. Correll), and `first check` for pages it hasn't seen. Only those vendors need the steps below; skip the rest. A `-` item is a hint for step 2, not a reason to remove a listing.
+Start with `make changes`. It compares each crawl page with what it listed last run (saved in `scripts/crawl-state.json`), asking with the page's ETag or Last-Modified date first so unchanged pages cost no download. It prints only vendors with something new: `+` items (marked `[not indexed]` when no listing links them), `-` items that are gone, `page text changed, same links` for plain HTML pages whose items have no links of their own (e.g. Correll), and `first check` for pages it hasn't seen. For Shopify stores it checks the store's whole product list first and skips its collections when nothing in the store changed, which can miss an existing product that was only moved into a crawled collection; a full catalog review now and then catches those. Only those vendors need the steps below; skip the rest. A `-` item is a hint for step 2, not a reason to remove a listing.
 
 For each vendor `make changes` reported:
 
