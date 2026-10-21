@@ -485,6 +485,34 @@
     Etsy blocks scripts and WebFetch (403). Listings use only the title Etsy shows in
     search results; check the shop by hand for other molds and details.
 
+- id: noble-glassware
+  name: NobleGlassware (Etsy)
+  url: https://www.etsy.com/shop/NobleGlassware
+  maker: noble-glassware
+  crawl: []
+  scope:
+    in: Tool sheaths for jacks and shears.
+  notes: >-
+    Etsy blocks scripts and WebFetch (403), and search results didn't give listing URLs,
+    so the listings link to the shop page. A human should find each listing's URL and
+    fill in materials and sizes. Not to be confused with NobileGlassware, a UK shop
+    selling finished glass.
+
+- id: lake-winnipeg-glassworks
+  name: Lake Winnipeg Glassworks
+  url: https://lakewpgglassworks.ca/
+  maker: lake-winnipeg-glassworks
+  platform: squarespace
+  crawl:
+    - https://lakewpgglassworks.ca/tools
+  scope:
+    in: Blowpipes and punties.
+    out: Finished glass (drinkware, decor, gift sets, memorial work).
+  notes: >-
+    The /tools page is the store collection "Pipes and Punties". Product URL slugs are
+    leftovers from a copied listing ("the-haven-vessel-..."), not the product names.
+    Pipes and punties are made to order in Canada with a 2-3 week lead time.
+
 - id: correll
   name: Correll Glass Studio
   url: https://www.correllglassstudio.com/
