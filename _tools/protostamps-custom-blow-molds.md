@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Custom blow molds made to your idea in wood, graphite, aluminum, steel or other materials.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Material: Wood, graphite, aluminum, steel, and more
 buy:

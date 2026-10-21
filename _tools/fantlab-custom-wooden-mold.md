@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A wooden mold made from your sketch, drawing, 3D file, or a blown sample, milled on CNC from a CAD/CAM model.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Input: Sketch, drawing, 3D file, or a glass sample (3D-scanned)
 buy:

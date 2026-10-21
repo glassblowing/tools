@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Robust bronze-bladed jacks for 2- or 3-gather pieces.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 9", bronze
 buy:

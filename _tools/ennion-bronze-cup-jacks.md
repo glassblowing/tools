@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Cup jacks with bronze blades, the tool Ennion started with.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: Bronze
 buy:

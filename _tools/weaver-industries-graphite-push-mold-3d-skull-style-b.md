@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A graphite push mold that forms a skull.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Block: 1/2" x 2" x 2"
 buy:

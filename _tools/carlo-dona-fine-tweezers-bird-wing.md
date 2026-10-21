@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Fine lampworking tweezers with bird wing-shaped plates for pressing small details.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Plates: 20 × 18.5 mm
 buy:

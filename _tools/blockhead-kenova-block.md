@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A classic round knob block based on the late block maker Walter Evans's designs. The detachable handle (sold separately) can be set up right- or left-handed, or you can use the knob alone in your palm.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Sizes: 1-1/2", 2", 2-1/2", 3", 3-1/2", 4", 4-1/2", and 5" (about 4–12.5 cm)
   Handle: Purpleheart

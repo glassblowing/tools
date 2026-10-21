@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A thicker-walled pipe for strength with heavy pieces.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Head: 1.5", 309 stainless
   Shaft: 3/4", 304 stainless, 1/8" wall

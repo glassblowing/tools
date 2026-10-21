@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A rotating mouthpiece that fits the end of a blowpipe, for comfort and to protect teeth when bench blowing.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Mouthpiece: Replaceable
 buy:

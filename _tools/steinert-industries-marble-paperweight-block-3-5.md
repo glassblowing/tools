@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A steel marble and paperweight block with a cutting edge that can be raised into the work, leaving little to tweeze off.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 3.5"
   Material: Steel

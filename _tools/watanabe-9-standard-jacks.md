@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Standard jacks with 9" smooth tool steel blades and a slim handle that closes without pinching.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: About 9", tool steel, wedge profile
   Handles: About 5"

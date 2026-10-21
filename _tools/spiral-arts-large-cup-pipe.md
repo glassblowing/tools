@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A cup pipe with a bigger head for larger gathers, good for big cups and small bowls.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: PI-LCP
   Body: .675" stainless (.120" wall) or 11/16" steel (.095" wall)

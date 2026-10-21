@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A rigid, durable general-purpose punty, the kind most glassblowers learn on.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: PU-34
   Body: 3/4" stainless (.120" wall) or chromoly steel (.095" wall)

@@ -7,7 +7,7 @@ disciplines:
 - flameworking
 summary: High-carbon spring steel tweezers in five lengths, with standard or beaked tips.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Lengths: XS 7.5", S/Regular 8.75", S/Fine 9", Medium 10.5", Large 12.5"
   Tips: Standard or beaked

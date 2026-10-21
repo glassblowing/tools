@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 48" long metal paddle, used as a heat shield or for loading.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Paddle: 5" × 7" or 6" × 9"
   Length: 48"

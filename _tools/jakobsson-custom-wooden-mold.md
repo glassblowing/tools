@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Solid-wood blow molds CNC-machined to your drawing, with no horizontal joints and stainless hardware. Large ones get handles or can run in a mechanical boy.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Hardware: Stainless steel
   Lead time: About 3–4 weeks

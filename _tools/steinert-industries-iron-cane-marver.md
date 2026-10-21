@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A ductile iron cane marver with 5 grooves per inch on one side and 6.5 on the other. It can go in an enclosed oven.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 16" × 8" × 5/8"
 buy:

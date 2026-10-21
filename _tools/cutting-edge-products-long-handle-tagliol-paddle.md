@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: The Short Tagliol's blade on a longer 9" handle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Material: Stainless steel
   Handle: 9", knurled, TIG welded

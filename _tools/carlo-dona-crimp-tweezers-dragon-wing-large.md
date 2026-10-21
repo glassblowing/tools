@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Convex-handle crimp tweezers with dragon wing plates.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 buy:
 - vendor: Carlo Donà
   url: https://www.carlodona.com/en/crimps/

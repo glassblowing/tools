@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Fat oval blades after Dino Tedeschi's design. Good for keeping a jack line thick, for trimming thin lips, and for flaring with little drag.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 9", steel, oval
 buy:

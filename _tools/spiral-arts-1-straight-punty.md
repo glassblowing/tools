@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Spiral Arts' basic large punty, for solid work and for large pieces where someone else turns for the gaffer.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: PU-100
   Body: 1" stainless (.120" wall) or chromoly steel (.095" wall)

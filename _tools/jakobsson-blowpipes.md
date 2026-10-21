@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Made-to-order blowpipes with carbon or stainless steel heads, plastic or brass mouthpieces, and custom sizes on request.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Body: 16 or 20 mm, 2 mm wall (standard)
   Head: 25, 30, 35, or 40 mm (standard)

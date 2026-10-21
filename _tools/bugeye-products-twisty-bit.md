@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A drill-driven bit that holds the end of a cane pull, for tighter, more even twists without waiting on a post.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Use: Twisting or pulling cane
   Accessories: Quick-connect extension shaft, guide handle, pull handle

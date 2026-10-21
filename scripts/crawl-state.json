@@ -15,7 +15,7 @@
   }
  },
  "https://ennionglasstools.com/collections/bronze-jacks": {
-  "etag": "W/\"page_cache:66462286019:ProductListController:60d956fcb2f12f15b81f33633d9d9d91\"",
+  "etag": "W/\"page_cache:66462286019:ProductListController:fe4b75a6b182c317067fdc0c99b57644\"",
   "checked": "2026-10-20",
   "items": {
    "https://ennionglasstools.com/products/bronze-cup-jacks": "Bronze Cup Jacks",
@@ -26,7 +26,7 @@
   }
  },
  "https://ennionglasstools.com/collections/other-stuff": {
-  "etag": "W/\"page_cache:66462286019:ProductListController:35fdc1e860c42b6fc7e4d298868e4ac2\"",
+  "etag": "W/\"page_cache:66462286019:ProductListController:d52c1a890156d297f2aaed18d1716425\"",
   "checked": "2026-10-20",
   "items": {
    "https://ennionglasstools.com/products/screw-on-pacioffi-parchoffi-handles": "Screw on Pacioffi (parchoffi) handles",
@@ -35,7 +35,7 @@
   }
  },
  "https://ennionglasstools.com/collections/steel-bladed-cup-jacks": {
-  "etag": "W/\"page_cache:66462286019:ProductListController:60449582041f7de4251d7283410afc77\"",
+  "etag": "W/\"page_cache:66462286019:ProductListController:de66603e9d4e5eaefbe4a8d265beb25a\"",
   "checked": "2026-10-20",
   "items": {
    "https://ennionglasstools.com/products/9-standard-jacks": "9” Steel Standard Jacks",
@@ -48,7 +48,7 @@
  },
  "https://ennionglasstools.com/products.json": {
   "etags": [
-   "W/\"page_cache:66462286019:ProductListController:0c88c46b02d69bfed135a3fdd5da4bf1\""
+   "W/\"page_cache:66462286019:ProductListController:13438c53085229f7b1e32fa5b4cbe819\""
   ],
   "checked": "2026-10-20"
  },
@@ -3045,7 +3045,7 @@
   }
  },
  "https://spiralarts.com/collections/often-overlooked-items": {
-  "etag": "W/\"page_cache:9497986:ProductListController:de4eb6eb13718f21b917b73659e80ba1\"",
+  "etag": "W/\"page_cache:9497986:ProductListController:2b2d2e3ba0dbb18bb84bedd87c71091b\"",
   "checked": "2026-10-20",
   "items": {
    "https://spiralarts.com/products/bench-and-side-table": "Bench and Side Table",
@@ -3054,7 +3054,7 @@
   }
  },
  "https://spiralarts.com/collections/pipes": {
-  "etag": "W/\"page_cache:9497986:ProductListController:c46c81fc1d26b8b76b1fa60adb6f8706\"",
+  "etag": "W/\"page_cache:9497986:ProductListController:69264d475d5c6a3a9c340dfd6367b1f1\"",
   "checked": "2026-10-20",
   "items": {
    "https://spiralarts.com/products/standard-workhorse": "Standard Workhorse  PI-SW",
@@ -3069,7 +3069,7 @@
   }
  },
  "https://spiralarts.com/collections/pipes-and-punties": {
-  "etag": "W/\"page_cache:9497986:ProductListController:63e83d9f6ea08422bd5c25aee4cd8dbf\"",
+  "etag": "W/\"page_cache:9497986:ProductListController:61543c670f7ecf3df83840e84d7bb371\"",
   "checked": "2026-10-20",
   "items": {
    "https://spiralarts.com/products/standard-workhorse": "Standard Workhorse  PI-SW",
@@ -3097,7 +3097,7 @@
   }
  },
  "https://spiralarts.com/collections/the-color-bundle": {
-  "etag": "W/\"page_cache:9497986:ProductListController:1bd347f7439e1362621578fbd9930517\"",
+  "etag": "W/\"page_cache:9497986:ProductListController:5f5a097dc7178b5e757131788444c69c\"",
   "checked": "2026-10-20",
   "items": {
    "https://spiralarts.com/products/powder-booth": "Powder Booth",
@@ -3107,7 +3107,7 @@
   }
  },
  "https://spiralarts.com/collections/tools-for-the-hot-shop": {
-  "etag": "W/\"page_cache:9497986:ProductListController:3d3b0f37af0039c1e3edd4b4b021cccb\"",
+  "etag": "W/\"page_cache:9497986:ProductListController:2114a713c714f745dd90374fe40dbcce\"",
   "checked": "2026-10-20",
   "items": {
    "https://spiralarts.com/products/casting-ladel": "Casting Ladle",
@@ -3122,7 +3122,7 @@
  },
  "https://spiralarts.com/products.json": {
   "etags": [
-   "W/\"page_cache:9497986:ProductListController:9216f042ee2ee8fd7c225bb874fed930\""
+   "W/\"page_cache:9497986:ProductListController:48197f8480d48bf96e1d1286614bedd8\""
   ],
   "checked": "2026-10-20"
  },
@@ -5607,7 +5607,7 @@
   "text": "79284afe7552"
  },
  "https://www.protostamps.com/collections/display-stamps-molds": {
-  "etag": "W/\"page_cache:60503884003:ProductListController:4b881f2809d30bdc3a945ca300b433fc\"",
+  "etag": "W/\"page_cache:60503884003:ProductListController:b9155f552ca0ab88b7a06350879dfca3\"",
   "checked": "2026-10-20",
   "items": {
    "https://www.protostamps.com/products/swg-custom-stamp-73-66mm": "Custom 3in Stamp",

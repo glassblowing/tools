@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A thin-walled, lighter version of the 3/4" Straight Punty.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: PU-34-UL
   Body: 3/4" stainless or chromoly steel, .065" wall

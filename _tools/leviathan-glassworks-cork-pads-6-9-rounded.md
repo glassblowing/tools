@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A pair of rounded 2"-thick dense cork pads with screwed-on handles, for shaping by hand.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 6" × 9" × 2"
   Sold as: Pair or single

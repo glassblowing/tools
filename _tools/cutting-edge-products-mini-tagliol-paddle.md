@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: The small-paddle version of the Cutting Edge tagliol, for finer sculpting and scoring.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Material: Stainless steel
   Handle: 6-3/4", knurled, TIG welded

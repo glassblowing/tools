@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Short 230 mm crimps for morise, flat, lines, leaf, and prunt work.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 230 mm
 buy:

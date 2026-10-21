@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A small, hollow, counterweighted punty with more stability than the Cup Punty.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: PU-SP1
   Body: 1/2" steel, .120" wall

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Shears made by Putsch's subsidiary in Italy, the best-known of its glassblowing tools.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 buy:
 - vendor: Putsch
   url: https://putschusa.com/tools

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A pipe for blowing very large or heavy pieces.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Head: 1.25", 309 stainless
   Shaft: 7/8", 304 stainless, 1/16" wall

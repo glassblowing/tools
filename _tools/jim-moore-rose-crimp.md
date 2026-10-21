@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A steel-padded crimp for rose petals.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Handle: 10-1/2" spring steel
 buy:

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Hand-forged straight calipers for measuring work, in three sizes.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Sizes: Small 180 mm, Medium 235 mm, Large 285 mm
 buy:

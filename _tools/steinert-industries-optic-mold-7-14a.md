@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 7" cast aluminum optic mold with 14 indentations, open at the bottom.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: 7-14A
   Pattern: 14 indentations

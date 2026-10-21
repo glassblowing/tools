@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 9/16" graphite tool for sculpting from inside a bubble, with a wood handle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 9/16"
 buy:

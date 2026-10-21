@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Short, compact, fast-opening diamond shears for lampworkers making larger pieces at the torch, designed with Roger Parramore.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: D2 tool steel
   Handles: Small or standard

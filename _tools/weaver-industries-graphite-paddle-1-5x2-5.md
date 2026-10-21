@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 1.5" × 2.5" graphite paddle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 1.5" × 2.5"
 buy:

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: The small flat tweezers in thinner metal for a softer squeeze.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 9-3/4"
 buy:

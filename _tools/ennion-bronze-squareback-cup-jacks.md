@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Bronze cup jacks on a Jim Moore-style squareback handle, which holds the blades more parallel when open. Good for opening thin, straight-sided cylinders and cones.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: Bronze
   Handle: Squareback

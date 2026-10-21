@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Straight 8" tweezers with thick tungsten tips.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 8"
   Tips: Tungsten, thick

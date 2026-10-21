@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A brass stamp mold ("fracchi") that presses a strawberry motif into a hot bit.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 18 mm
 buy:

@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Smaller jacks with offset blades for flameworkers, good for stem work, flaring, and small goblets and cups.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 6" or 8", offset
   Overall length: 15-1/2" (6" blade)

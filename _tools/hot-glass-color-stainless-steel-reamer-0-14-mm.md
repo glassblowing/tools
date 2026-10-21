@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A stainless reamer covering 0 to 14 mm, with a screw cap.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Range: 0–14 mm
 buy:

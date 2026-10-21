@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: 'A cover for a wet newspaper shaping pad: woven graphite on the working side, sewn with Kevlar thread, so the paper never touches the glass.'
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Working face: Woven graphite fibre
   Thread: Kevlar

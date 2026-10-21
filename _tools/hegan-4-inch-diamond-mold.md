@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 4" bronze diamond mold that makes lens-like windows. The 16-point version gives bigger windows but is harder to release; the 20-point is easier for beginners.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Points: 16 or 20
   Height: 4"

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A crimp that presses angled lines for feathers.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Ends: 1.5" × 2", stainless
   Overall length: 13.5"

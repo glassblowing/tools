@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Forms and finishes marbles from about 3/4" to 2".
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: MF1
 buy:

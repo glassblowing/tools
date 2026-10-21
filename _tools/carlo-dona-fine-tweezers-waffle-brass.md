@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Fine lampworking tweezers with waffle plates for texturing small details.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Plates: 17 × 27 mm, brass
 buy:

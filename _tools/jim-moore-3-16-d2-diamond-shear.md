@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: The standard diamond shear profile with thicker, hollow-ground D2 blades for demanding work.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blade: 4" long, 3/16" thick, D2, hollow ground
 buy:

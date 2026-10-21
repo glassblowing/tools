@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A graphite marble mold with 2" and 2-1/4" cavities.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Cavities: 2", 2-1/4"
 buy:

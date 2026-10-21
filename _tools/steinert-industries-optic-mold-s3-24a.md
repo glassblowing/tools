@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 2-5/8" cast aluminum optic mold with 24 pointed ribs, open at the bottom.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: S3-24A
   Pattern: 24 pointed ribs

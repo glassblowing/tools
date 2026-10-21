@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: 'A propane hand torch kit: trigger handle with pilot valve, 4" extension tube, open burner tip, hose, regulator and striker.'
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Kits: 109,000 or 197,000 BTU, 6' or 12' hose
   Tips: 50K, 120K, 197K, 297K BTU

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A European-style diamond-shaped block with a more pointed, bullet-shaped tip than the Seattle style, which can save some marvering.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Sizes: 4, 5, 6, 8, 10, 12, 14, and 15 cm
   Head: Pacific Northwest bigleaf maple

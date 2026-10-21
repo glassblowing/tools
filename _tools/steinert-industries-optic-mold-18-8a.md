@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 18" cast aluminum optic mold with 8 pointed ribs, open at the bottom.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: 18-8A
   Pattern: 8 pointed ribs

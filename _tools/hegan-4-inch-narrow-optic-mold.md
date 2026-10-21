@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 4" bronze optic mold that tapers quickly to a closed, concave bottom, for narrow forms.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Ribs: 12, 14, 16, 18, 20, or 24
   Height: 4"

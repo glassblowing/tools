@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Thinner, pointier blades than the cup jacks, almond-shaped so they don't drag on the inside wall.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: Steel, almond profile
 buy:

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: 14" jack tweezers for deliberate wide lines, such as pre-cutting fingers and legs in sculpture.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 14"
   Material: High-carbon spring steel

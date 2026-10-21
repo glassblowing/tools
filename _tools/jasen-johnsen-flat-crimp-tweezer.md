@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Flat crimps (mashers) with long, maneuverable handles and rounded tips that don't leave angular marks.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Sizes: Small or large
 buy:

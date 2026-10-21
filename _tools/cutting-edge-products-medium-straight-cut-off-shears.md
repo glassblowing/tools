@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A slightly smaller version of the Big Straight Cut-Off, good for casting and hot sculpting.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: D2 tool steel
   Handles: Small or standard

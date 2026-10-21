@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: 'A four-in-one graphite optic mold: 8-, 10-, and 12-point optics plus a small heart.'
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Block: 1" × 3" × 3"
 buy:

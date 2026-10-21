@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A graphite sphere mold with a long handle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 buy:
 - vendor: Hot Glass Color & Supply
   url: https://hotglasscolor.com/products/sphere-mold-w-long-handle

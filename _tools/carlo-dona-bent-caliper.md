@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Hand-forged bent calipers for measuring work, in three sizes.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Sizes: Small 210 mm, Medium 250 mm, Large 300 mm
 buy:

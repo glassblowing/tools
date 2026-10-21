@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Square-back parchoffis, available with grooved ("licorice stick") or smooth blades and long or short handles.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: Grooved ("licorice stick") or smooth
   Handles: Long or short

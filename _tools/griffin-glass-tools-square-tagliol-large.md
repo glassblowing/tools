@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A large square brass tagliol with a wooden handle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blade: Brass
   Handle: Wood

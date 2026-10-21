@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 5" × 24" fine-grade cherry paddle.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Size: 5" × 24"
   Wood: Cherry, fine grade

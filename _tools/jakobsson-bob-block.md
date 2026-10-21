@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A more rounded block that's especially good for gathering.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Wood: Swedish alder
   Handle: Removable, on an aluminum bracket with stainless screws

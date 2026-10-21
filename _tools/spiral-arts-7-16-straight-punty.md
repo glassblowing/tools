@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: An all-stainless 7/16" rod for bits and handles, or a small punty in a pinch.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: PU-716
   Body: 7/16" stainless

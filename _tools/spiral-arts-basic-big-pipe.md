@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Spiral Arts' most popular large pipe, with a double-welded, reinforced head for big work.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: PI-HBP
   Body: 1" stainless (.120" wall) or chromoly steel (.095" wall)

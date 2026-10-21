@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 4.5" cast aluminum optic mold with 12 scalloped indentations, closed at the bottom.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: N4.5-R-12B
   Pattern: 12 scalloped indentations

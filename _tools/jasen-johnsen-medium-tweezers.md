@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: The everyday 11" workhorse tweezers, forged from spring steel.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 11"
   Material: High-carbon spring steel

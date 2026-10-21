@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A graphite push mold that forms an arrowhead.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 3/8" × 2" × 2"
 buy:

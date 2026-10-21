@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: An 18 cm Swedish-style oval block, CNC-cut, with a flat back for extra shaping.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 18 cm
 buy:

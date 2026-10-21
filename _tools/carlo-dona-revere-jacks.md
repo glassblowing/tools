@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Hand-forged jacks from Murano with a profile for revere work.
 added: 2026-09-29
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 buy:
 - vendor: Carlo Donà
   url: https://www.carlodona.com/en/lampworking/

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 9 cm oval Better Block with a removable, ergonomic handle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 9 cm
   Handle: Removable

@@ -7,7 +7,7 @@ disciplines:
 - flameworking
 summary: Cut-off shears for pulling cane and murrine. They're slightly larger than the Big Combo, with the same thick blades and no pipe grabber.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: Thick D2 tool steel, slotted
   Handles: Small or standard

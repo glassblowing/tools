@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 3/8" graphite soffietta (puffer) with a straight tip, for lampworking.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 3/8"
 buy:

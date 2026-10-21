@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Stainless pacioffi handles that take wooden sticks, in two handle lengths.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Handles: 120 or 140 mm
   Stick holder: 35 mm, 19 mm diameter

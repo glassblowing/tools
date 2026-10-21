@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A versatile size for someone who only owns one pair, with a slightly longer blade and handle than the 7.5".
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: About 8", tool steel, wedge profile
   Handles: About 4.5"

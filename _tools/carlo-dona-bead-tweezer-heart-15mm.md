@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Lampworking press tweezers that form a heart bead.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 15 mm
 buy:

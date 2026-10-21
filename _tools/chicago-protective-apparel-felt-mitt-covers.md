@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Closed-top carbon/Kevlar felt covers that go over gloves or mitts, sold in pairs.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Size: 9" (jumbo)
   Sold as: Pair

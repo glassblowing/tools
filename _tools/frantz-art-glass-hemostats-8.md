@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: 8" stainless steel hemostats for holding small parts.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 8"
   Material: Stainless steel

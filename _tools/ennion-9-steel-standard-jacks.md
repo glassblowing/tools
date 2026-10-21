@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Foil-shaped steel blades brazed into stiff handles that don't flex when you squeeze hard.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 9", steel
 buy:

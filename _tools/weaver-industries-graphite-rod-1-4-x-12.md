@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 1/4" × 12" fine-grain graphite rod.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Diameter: 1/4"
   Length: 12"

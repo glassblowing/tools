@@ -7,7 +7,7 @@ disciplines:
 - flameworking
 summary: A layout tool for cane pick-ups and roll-ups. It divides a circumference evenly, so you don't have to do the pi math.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Material: Waterjet-cut aluminum, stainless hardware
 buy:

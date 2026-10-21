@@ -7,7 +7,7 @@ disciplines:
 - flameworking
 summary: A crimp with 2" pads for pinching petals and similar sculptural details.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Pads: 2"
   Overall length: 12-1/2"

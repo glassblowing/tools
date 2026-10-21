@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Parchoffi for smooth curves and graceful transitions. The large version has longer handles and a bigger stick bore.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Sizes: Small or large
   Sticks: Cherry, sold separately in pairs

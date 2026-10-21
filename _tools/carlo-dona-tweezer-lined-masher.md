@@ -7,7 +7,7 @@ disciplines:
 - flameworking
 summary: Masher tweezers with lined plates for flattening and texturing bits.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 buy:
 - vendor: Carlo Donà
   url: https://www.carlodona.com/en/lampworking/

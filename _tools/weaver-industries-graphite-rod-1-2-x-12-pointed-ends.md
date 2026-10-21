@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 1/2" × 12" fine-grain graphite rod, sharpened to a point at both ends.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Diameter: 1/2"
   Length: 12"

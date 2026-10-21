@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 6" cast aluminum optic mold with 40 pointed ribs, closed at the bottom.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: 6-8-40A
   Pattern: 40 pointed ribs

@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A graphite marble mold for boro and soft glass.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Cavities: 3/8", 1/2", 5/8", 3/4", 7/8" & 1"
 buy:

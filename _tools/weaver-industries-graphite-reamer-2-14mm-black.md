@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A graphite reamer covering 2-14mm.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Range: 2-14mm
 buy:

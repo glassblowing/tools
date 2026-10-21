@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A fine-grain graphite block in Blockhead's basic shape, set on a birch-ply base with rubber feet so it sits or clamps on the marver for hands-free shaping.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Sizes: 4cm, 5cm, 6cm, 7cm, 8cm, 10cm
   Material: Graphite

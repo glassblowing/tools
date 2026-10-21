@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A small lampworking blowpipe with a brass mouthpiece in the Igor Balbi style.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Dimensions: 16mm pipe, 8mm tube, 4mm countersunk opening
   Mouthpiece: Brass

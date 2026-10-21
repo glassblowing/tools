@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 2.5 mm hollow bead mandrel.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 buy:
 - vendor: Carlo Donà
   url: https://www.carlodona.com/en/lampworking/

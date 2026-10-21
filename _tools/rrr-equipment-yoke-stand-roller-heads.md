@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Roller heads that fit the R.R.R. tripod yoke stand.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 buy:
 - vendor: Hot Glass Color & Supply
   url: https://hotglasscolor.com/products/r-r-r-yoke-stand-roller-heads

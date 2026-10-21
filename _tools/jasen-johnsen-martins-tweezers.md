@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: 13" sculpting tweezers designed by Martin Janecky.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 13"
 buy:

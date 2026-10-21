@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: An egg-shaped wooden block made from European wood.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Wood: European
 buy:

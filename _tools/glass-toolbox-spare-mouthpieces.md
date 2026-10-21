@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Four spare mouthpieces for Glass Toolbox's blow-hose kits and blowpipe extenders.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Pack: '4'
 buy:

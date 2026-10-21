@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Solid gathering irons in three diameters.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Diameters: 8, 10, or 12 mm
 buy:

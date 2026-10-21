@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Fine lampworking tweezers, 180 mm long.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 180 mm
 buy:

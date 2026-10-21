@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Heavy-duty, wide-bite shears after vintage Putsch Czech-style designs. They open wide enough to pick up a beer can.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: Hand-carved D2 tool steel, hollow ground
   Handles: Welded

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A rounded block for shaping paperweights.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Sizes: 6, 7, 8, 9, and 10 cm
   Head: Pacific Northwest bigleaf maple

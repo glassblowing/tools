@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A sturdy rolling yoke with adjustable height, V-groove casters, and a post for adding weight on big pieces.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Size: 33" deep × 23" wide
   Roller height: 30"–36", adjustable

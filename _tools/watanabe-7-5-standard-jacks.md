@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: 'The maker''s most popular size: an all-round jack with smooth tool steel blades and a lively spring, modeled on Dino jacks.'
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: About 7.5", tool steel, wedge profile
   Handles: About 4"

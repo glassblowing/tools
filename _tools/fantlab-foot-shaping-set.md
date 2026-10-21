@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Two profile blocks and a counter-block for shaping feet the same way every time.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Set: 2 profile blocks, 1 counter-block
   Size: To order, by size and shape

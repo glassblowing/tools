@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: 'Tools for making glass chain: a chain tool, and a link joiner for closing a chain into a loop.'
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Parts: Chain tool and link joiner (sold separately)
 buy:

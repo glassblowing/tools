@@ -7,7 +7,7 @@ disciplines:
 - flameworking
 summary: A narrow flat crimp for small flowers and sculpting. Also good for lampworking.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Ends: 0.5" × 2.25"
   Overall length: 13.5"

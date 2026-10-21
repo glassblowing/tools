@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A stouter, beefier-bladed version of the bronze cup jacks.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 8", bronze
 buy:

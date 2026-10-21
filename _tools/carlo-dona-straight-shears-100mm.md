@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Hand-forged straight shears with 100 mm blades.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Handles: Standard or small
   Blades: 100 mm

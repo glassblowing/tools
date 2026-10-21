@@ -7,7 +7,7 @@ disciplines:
 - flameworking
 summary: A 7' latex blow hose with a right-angle brass swivel, two mouthpieces, and silicone adapters for 15–16 mm and 18–19 mm pipes.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Hose: 7', latex
   Swivel: 1/4" right-angle brass

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A one-sided aluminum impression plate for rolling a pattern into hot glass. A second side can be added when ordering.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 6" × 15" × 1/2"
   Material: Aluminum

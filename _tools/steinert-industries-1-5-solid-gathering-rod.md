@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A stainless gathering rod with a 1.5" solid ball on a 1/2" shaft, with a stop collar and grip.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 54"
   Ball: 1.5" solid

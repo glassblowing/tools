@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Steinert's standard pipe, balancing weight, strength, and comfort.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Head: 0.75", 309 stainless
   Shaft: 3/4", 304 stainless, 1/16" wall

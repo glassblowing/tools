@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A heavy-duty 7/8" straight punty for larger work.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: PU-78
   Body: 7/8" stainless (.120" wall) or chromoly steel (.095" wall)

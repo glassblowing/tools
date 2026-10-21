@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A reamer sized to a standard bar shot glass.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: SGR
   Reamer: 27 × 41 mm × 2-1/8" long

@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Ten 1/8" bead mandrels, 12" long.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Diameter: 1/8"
   Length: 12"

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 4" bronze star-shaped optic mold with eight points and an open, flat bottom.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Points: '8'
   Height: 4"

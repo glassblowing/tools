@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A pair of Archetype wood molds, top and bottom, for a snowman ornament.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Series: Archetype
   Material: Hardwood

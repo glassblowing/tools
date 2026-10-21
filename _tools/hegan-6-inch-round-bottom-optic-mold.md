@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 6" round-bottom bronze optic mold with triangular ribs. You don't have to cut off the bottom of the bubble after blowing, which saves time in production.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Ribs: 12, 14, 16, 18, 20, or 24
   Height: 6"

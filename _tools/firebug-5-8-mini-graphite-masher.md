@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 5/8" round graphite masher on a small oak handle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: M58
   Handle: 3/8" × 5" oak

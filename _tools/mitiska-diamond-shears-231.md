@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Handmade diamond ("kulaté", round) glassblowing shears, 260 mm long.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Model: No. 231
   Length: 260 mm

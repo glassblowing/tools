@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A smaller cup pipe for blown stems, hollow handles, and small cups.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: PI-SMC
   Body: .540" stainless (.120" wall) or 9/16" mild steel (.083" wall)

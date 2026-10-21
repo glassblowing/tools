@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Light straight shears for flamework.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 40, 50, or 60 mm
 buy:

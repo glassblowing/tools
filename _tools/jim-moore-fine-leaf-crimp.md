@@ -7,7 +7,7 @@ disciplines:
 - flameworking
 summary: A very fine leaf-texture crimp for delicate leaves and feathers.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Handle: 9" spring steel
   Pad: 1-1/4" × 1-3/4" bronze, 16 grooves per inch

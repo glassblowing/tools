@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A curved fork for handling pieces in the garage.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 buy:
 - vendor: Correll Glass Studio
   url: https://www.correllglassstudio.com/garage-tools

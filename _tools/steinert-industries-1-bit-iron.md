@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A stainless bit iron for quick bit work, with a 2" head on a 1/2" shaft.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 54"
 buy:

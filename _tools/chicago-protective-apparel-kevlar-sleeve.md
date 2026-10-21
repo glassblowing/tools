@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A woven Kevlar arm sleeve, with or without a thumbhole.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Lengths: 14" or 18"
   Thumbhole: Optional

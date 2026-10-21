@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Lampworking press tweezers that form a 6-point flower bead.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 14 mm
 buy:

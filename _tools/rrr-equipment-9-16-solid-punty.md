@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A solid 9/16" bit rod for work that doesn't need a full 3/4" rod.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Body: 9/16" solid
 buy:

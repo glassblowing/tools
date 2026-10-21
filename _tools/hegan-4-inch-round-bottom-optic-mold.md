@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 4" bronze optic mold with triangular ribs, designed for goblet tops and also good for ornaments and pumpkin stems.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Ribs: 12, 14, 16, 18, 20, or 24
   Height: 4"

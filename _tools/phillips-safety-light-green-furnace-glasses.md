@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Polycarbonate light-green lenses for furnace work, blocking UV and IR while keeping colors readable, in a range of frames.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Lens: Light green polycarbonate
   Protection: UV and IR

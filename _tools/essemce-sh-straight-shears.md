@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Sharp, pointed straight shears for pulling out and snipping bubbles from a gather. The longer SH-2 cuts the trail from a ladle or gathering iron cleanly when casting.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 3-3/4" or 4-1/2" (from bolt center)
   Handles: Large (yellow) or small (red)

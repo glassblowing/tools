@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Heavy-duty stainless tongs for loading the annealer, handy for ornaments and pumpkins. The tips have replaceable high-temperature covers.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Length: 16"
   Material: 18-gauge stainless steel

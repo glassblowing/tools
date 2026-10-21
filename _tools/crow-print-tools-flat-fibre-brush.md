@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A copper-bound fibre brush on a sealed hemp handle for dusting color bar, garage parts and cane pickups; it burns down slowly.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Length: 230 mm
   Width: 45 mm

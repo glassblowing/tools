@@ -7,7 +7,7 @@ disciplines:
 - flameworking
 summary: A brass stamp that presses a reticello pattern into hot glass.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 30 mm or 2 in (50.8 mm)
 buy:

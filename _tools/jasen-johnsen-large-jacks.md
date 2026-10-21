@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Jacks for larger work, with longer hand-forged blades modeled on Dino jacks.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 9"–9.5", hand-forged
 buy:

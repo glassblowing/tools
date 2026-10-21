@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Custom graphite stamps for hot glass, made to your design; scope it with Protostamps by email first.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Material: Graphite
 buy:

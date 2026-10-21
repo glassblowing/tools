@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 300 × 200 mm wooden board with slots across its face.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Size: 300 × 200 mm
 buy:

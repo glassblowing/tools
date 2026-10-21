@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Brass ring-mandrel cylinders on a support.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Sizes: Ø 16–20 mm
 buy:

@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Fine lampworking tweezers that press a small heart.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 8 or 10 mm
 buy:

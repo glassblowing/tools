@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Thicker, shorter blades make these very strong, stiff jacks, similar to the style Antonio Dino originally made.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 200, 230, or 280 mm
   Handles: 120–160 mm

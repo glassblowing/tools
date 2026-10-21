@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A solid stainless punty rod with a stop collar and grip.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 54"
 buy:

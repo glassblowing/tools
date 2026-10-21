@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A brass stamp mold ("fracchi") that presses a lion (style 1) motif into a hot bit.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 25 × 19 mm
 buy:

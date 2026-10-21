@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Cup jacks with thin, tear-drop blades.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 7-3/4"–8", thin tear-drop
   Strap: 1-1/2"

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: An extra-thick, full-bodied block built to last through heavy classroom use.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Sizes: 5, 6, 7, and 8 cm
   Head: Pacific Northwest bigleaf maple

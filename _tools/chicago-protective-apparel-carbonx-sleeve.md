@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: An 18" CarbonX arm sleeve with a thumbhole.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Length: 18"
   Sold as: Single sleeve

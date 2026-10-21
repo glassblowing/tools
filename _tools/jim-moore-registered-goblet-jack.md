@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A specialty jack for Italian-style goblet work. Each pair is stamped with a registration number.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 7"
 buy:

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A Hegan stainless steel punty, straight or with a step-down nose for a smaller punty mark.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Diameters: 1/2" or 3/4"
   Length: '53" (3/4" step-down: 55.5")'

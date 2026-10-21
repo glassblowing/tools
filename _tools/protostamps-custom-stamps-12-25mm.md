@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A small custom brass or graphite stamp made from your logo or design, for punty marks, pendants and signatures.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Size: 12–25 mm
   Material: Brass or graphite

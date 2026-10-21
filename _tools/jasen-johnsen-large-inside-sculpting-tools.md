@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Heavier ball-ended rods for sculpting from inside a bubble.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Rod: 5/16" stainless, solid steel balls
   Set: 5 tools

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A parchoffi designed to hold graphite sticks, in two sizes.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Sizes: Small or large
   Sticks: Graphite, straight or tapered, sold separately

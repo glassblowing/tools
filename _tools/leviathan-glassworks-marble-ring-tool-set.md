@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Four replaceable ring tools, 1.5" to 3", each on its own color-coded handle.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Rings: 1.5", 2", 2.5", 3"
   Handles: 4, color-coded

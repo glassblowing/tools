@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A T-handled ladle for casting into sand molds, emptying a furnace, or glazing a new crucible.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Sizes: 4", 6", or 8" bowl
   Length: '60-1/2" (8": 62-1/2")'

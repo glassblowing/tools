@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Snub-nosed shears for trimming lips. Blunt tips and slightly curved blades avoid digging in and keep tool marks down.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 2-1/4" or 2-1/2" (from bolt center)
   Handles: Large (yellow) or small (red)

@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: An 8" × 8" solid graphite marvering pad, heavy enough to stay put while you work.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 8" × 8"
   Thickness: 1/2"

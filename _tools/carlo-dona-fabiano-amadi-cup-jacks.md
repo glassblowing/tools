@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Cup jacks with long 300 mm treated-steel blades, named for Fabiano Amadi.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 300 mm
 buy:

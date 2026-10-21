@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Ennion jack handles with brazed-in stainless tubes that hold wood or cardboard sticks, for parchoffi work.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Holds: Wood or cardboard tubes
 buy:

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A finer ridged crimp for light texture in feathers and leaves.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Ends: 1" × 2.5", stainless
   Overall length: 13.5"

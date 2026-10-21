@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A graphite push mold that forms a leaf.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Cavity: 3/4" × 1"
   Block: About 2" × 2"

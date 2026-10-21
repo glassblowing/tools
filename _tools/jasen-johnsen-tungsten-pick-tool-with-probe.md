@@ -7,7 +7,7 @@ disciplines:
 - flameworking
 summary: A tungsten pick with a probe end, handmade by Jasen Johnsen.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 buy:
 - vendor: Hot Glass Color & Supply
   url: https://hotglasscolor.com/products/tungstun-pick-tool-w-probe-copy

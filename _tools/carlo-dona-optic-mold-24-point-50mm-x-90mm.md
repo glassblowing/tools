@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 24-point optic mold for ribbing a gather, 50 mm across.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Points: '24'
   Size: 50 mm diameter × 90 mm tall

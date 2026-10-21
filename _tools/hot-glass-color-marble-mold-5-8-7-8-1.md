@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A graphite bead and marble mold on an aluminum handle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Cavities: 5/8", 7/8", 1"
 buy:

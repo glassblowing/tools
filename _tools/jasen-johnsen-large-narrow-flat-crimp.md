@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A flat crimp for larger flowers and sculpting.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Ends: 0.75" × 2.5"
   Overall length: 13.5"

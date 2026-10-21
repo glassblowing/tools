@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: An aluminum cane marver with 6.5 grooves per inch on one side and 5 on the other, for use below 900°F.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 16" × 8" × 5/8"
 buy:

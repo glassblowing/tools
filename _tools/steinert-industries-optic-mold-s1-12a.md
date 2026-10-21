@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 2-5/8" cast aluminum optic mold with 12 scalloped ribs, open at the bottom.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: S1-12A
   Pattern: 12 scalloped ribs

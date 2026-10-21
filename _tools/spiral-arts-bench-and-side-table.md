@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A glassblowing bench with a separate side tool table, in powder-coated steel tube with maple seat and table.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Bench height: 21.5"
   Rail height: 30.5"

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 4" cast aluminum optic mold with 12 semi-circular indentations, closed at the bottom.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: 4-12-12B
   Pattern: 12 semi-circular indentations

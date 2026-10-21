@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A stainless fin mold for faceted sherry glasses.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Facets: 6 or 8
   Size: 4-1/2" tall, 3" base

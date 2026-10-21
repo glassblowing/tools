@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: English-looking diamond shears with a wider, Putsch-style bite and ergonomic handles that open fully for most hand sizes.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: D2 tool steel, non-90° geometry for a wider bite
   Handles: Based on pre-war French shears

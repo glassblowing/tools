@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Standard jacks with tear-drop blades, hand-made in Minnesota and offered in cup, 8", 9", and 10" sizes.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Sizes: Cup, 8", 9", 10"
   Blades: Tear-drop

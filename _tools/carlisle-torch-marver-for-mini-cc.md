@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A graphite marver that mounts on the Carlisle Mini CC torch.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Part number: '303401'
 buy:

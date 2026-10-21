@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 2" ring tool on a handle for shaping marbles and spheres; the ring is replaceable.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Diameter: 2"
 buy:

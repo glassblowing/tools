@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 1/2" graphite soffietta (puffer) with a straight tip, for lampworking.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 1/2"
 buy:

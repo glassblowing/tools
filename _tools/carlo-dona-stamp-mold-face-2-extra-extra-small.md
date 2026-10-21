@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A brass stamp mold ("fracchi") that presses a face (second design) motif into a hot bit.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 buy:
 - vendor: Carlo Donà
   url: https://www.carlodona.com/en/stamps/

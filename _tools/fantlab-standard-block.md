@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A wooden block in Fantlab's two standard profiles, numbered by its largest inside diameter in centimeters.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Sizes: '#4 to #24 (even numbers)'
   Shapes: Standard I, Standard II

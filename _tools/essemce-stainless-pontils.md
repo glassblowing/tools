@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Stainless steel pontils, straight or step-down, from 14 to 25 mm.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Diameters: 14, 16, 18, 20, or 25 mm
   Head: Straight or step-down

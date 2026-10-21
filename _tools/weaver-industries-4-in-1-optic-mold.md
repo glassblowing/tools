@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A four-in-one graphite optic push mold.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 buy:
 - vendor: Hot Glass Color & Supply
   url: https://hotglasscolor.com/products/4-in-1-optic-mold

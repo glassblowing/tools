@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Cutting Edge's best-selling trim shears. A curved blade keeps the cut consistent, and a round nose keeps them from snagging.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: Curved D2 tool steel, doesn't fully close
   Handles: Small or standard

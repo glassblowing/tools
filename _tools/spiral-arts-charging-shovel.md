@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A shovel for charging cullet into the furnace. It holds about 25 lb, in stainless (16 lb) or a lighter aluminum version (8 lb).
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Head: 7" × 18", stainless or aluminum
   Body: Chromoly

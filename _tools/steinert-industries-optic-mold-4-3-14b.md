@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 4" cast aluminum optic mold with 14 ribs, closed at the bottom.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: 4-3-14B
   Pattern: 14 ribs

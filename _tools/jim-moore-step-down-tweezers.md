@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Flat tweezers whose tips step down to a fine point.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Lengths: Extra small 6-7/8", small 9-5/8"
 buy:

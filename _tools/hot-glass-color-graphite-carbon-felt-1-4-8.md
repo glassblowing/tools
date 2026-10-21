@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A soft graphite felt pad.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 1/4" × 8"
 buy:

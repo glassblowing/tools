@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 3" × 20" wooden paddle for use dry.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 3" × 20"
   Wood: Cherry, fine grade

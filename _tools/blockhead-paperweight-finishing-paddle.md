@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 4" × 20" cherry paddle with 2", 2.5" and 3" holes for finishing paperweights.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Size: 4" × 20"
   Thickness: 1/2"

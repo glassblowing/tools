@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Cup jacks with standard or oval blades, from narrow-strap 6" models up to 8" blades, including the new Boyd model with a 34 mm strap.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 155–200 mm, standard or oval
   Strap width: 27 (narrow), 34 (Boyd), 40, or 45 mm

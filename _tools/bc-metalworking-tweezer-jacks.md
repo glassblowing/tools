@@ -7,7 +7,7 @@ disciplines:
 - flameworking
 summary: A compact tweezer-style jack with short 4.5" blades.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 4-1/2"
   Overall length: 12-3/4"

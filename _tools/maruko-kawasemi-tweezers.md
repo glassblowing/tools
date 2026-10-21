@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Maruko's Kawasemi tweezers in small, medium, and large.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Lengths: Small 230 mm, Medium 290 mm, Large 340 mm
   Stock numbers: TWS-K, TWM-K, TWL-K

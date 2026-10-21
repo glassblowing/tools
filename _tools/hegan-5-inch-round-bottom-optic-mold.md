@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 5" bronze optic mold whose ribs taper to a closed, concave bottom.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Ribs: 12, 14, 16, 18, 20, or 24
   Height: 5"

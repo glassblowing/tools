@@ -20,4 +20,5 @@ type: blowpipes
 image: https://images.squarespace-cdn.com/content/v1/5c5b75c9755be2365ea08cd0/75e37018-6264-4deb-9734-0ce471a29b9f/IMG_8465.jpeg?format=1000w
 image_credit: Lake Winnipeg Glassworks
 image_source: https://lakewpgglassworks.ca/tools/p/the-haven-vessel-8drz9
+last_checked: 2026-10-20
 ---

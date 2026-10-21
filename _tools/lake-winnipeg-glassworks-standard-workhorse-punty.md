@@ -19,4 +19,5 @@ type: punties
 image: https://images.squarespace-cdn.com/content/v1/5c5b75c9755be2365ea08cd0/665978da-4713-4a64-8e95-1b8596c5d285/IMG_8284.jpeg?format=1000w
 image_credit: Lake Winnipeg Glassworks
 image_source: https://lakewpgglassworks.ca/tools/p/the-haven-vessel-8drz9-cepp5
+last_checked: 2026-10-20
 ---

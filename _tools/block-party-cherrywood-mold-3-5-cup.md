@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A cherrywood mold for a straight-sided cup, 3" across and 5" tall.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 3" diameter × 5" tall
 buy:

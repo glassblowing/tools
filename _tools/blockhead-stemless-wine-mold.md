@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: An Archetype mold for a stemless wine glass, in wood or graphite.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Series: Archetype
   Material: Hardwood or Graphite

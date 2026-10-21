@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Jacks that hold two triangular diamond files, for scoring necks so thin or cold pieces break cleanly.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Files: 5-1/2" triangular diamond, two included (replacements sold in pairs)
 buy:

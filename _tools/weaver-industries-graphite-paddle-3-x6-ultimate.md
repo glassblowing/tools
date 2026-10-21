@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 3" × 6" graphite paddle with a hardwood handle, beveled edge, and V-notch.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 3" × 6"
 buy:

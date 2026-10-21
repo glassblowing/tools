@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 55" Hegan blowpipe with a stainless head, in chromoly or stainless steel.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Diameter: 3/4"
   Length: 55"

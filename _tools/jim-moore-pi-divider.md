@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Measures a layout of cane with its straight arms and gives the collar size needed with its curved end.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Sizes: Small 6", medium 12"
 buy:

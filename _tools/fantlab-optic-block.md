@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A custom block delivered as a set with a slightly oversized mold, for an even outside over an optic-patterned inside.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Sold as: Block and mold set
   Size: Made to order

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 5" taglio for small work. The square end can also be used for sculpting.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blade: 5"
   Build: High-carbon spring steel blade, hand-turned purpleheart handle, stainless end cap

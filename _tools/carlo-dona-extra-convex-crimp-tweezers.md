@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Crimp tweezers with extra-convex handles, in the standard crimp patterns.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Patterns: Dragon wings, coppo, spoons, waffle, flat narrow and wide, flat angle, prunts morise, eyes, lines narrow and wide, rose petal, big long rose petal, leaf
 buy:

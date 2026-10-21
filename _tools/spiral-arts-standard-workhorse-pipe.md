@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Spiral Arts' general-purpose blowpipe, suitable for anyone from a first-year student to a production blower.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: PI-SW
   Body: 3/4" stainless (.120" wall) or chromoly steel (.095" wall)

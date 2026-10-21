@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A round, tapered ("pino") tagliol with a steel handle for sculpting, flattening, and scoring.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blade: 220 × 50 mm
   Handle: Steel

@@ -7,7 +7,7 @@ disciplines:
 - flameworking
 summary: A raggilume fin mold for lampworking with 12 blades.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: '12'
   Size: 30 mm diameter × 65 mm tall

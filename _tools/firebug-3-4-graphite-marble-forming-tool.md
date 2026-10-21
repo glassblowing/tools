@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Forms and finishes marbles from about 1/2" to 1-1/2".
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: MF34
 buy:

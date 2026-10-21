@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A crimp for pinching V shapes and sharp edges on flat work.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Ends: 2" × 2.5"
   Overall length: 13.5"

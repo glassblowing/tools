@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A metal tripod stand for the R.R.R. yoke roller head, or for any fitting that goes into a standard 1/2" pipe.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Fits: R.R.R. roller head, standard 1/2" pipe fittings
 buy:

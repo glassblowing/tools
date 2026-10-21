@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 18 cm round block head on a removable, ergonomic handle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 18 cm
   Head: Round

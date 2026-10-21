@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 200 cm silicone blow hose with three pipe adapters and spare mouthpieces in a carry case, for blowing alone.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Hose: 200 cm, platinum-cured silicone
   Includes: 3 adapters, spare mouthpieces, case

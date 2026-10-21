@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Handmade straight duckbill ("kachny") shears, 230 mm long.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Model: No. 161
   Length: 230 mm

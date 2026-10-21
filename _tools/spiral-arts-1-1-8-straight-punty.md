@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: An extra-large chromoly punty for large pieces. The flared head gives the punty more support.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: PU-125
   Body: 1-1/8" chromoly steel (4130), .095" wall

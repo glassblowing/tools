@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A counterweighted punty for large vessels and solid work.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: PU-TBO
   Body: 1" chromoly steel (.095" wall) or stainless (.120" wall)

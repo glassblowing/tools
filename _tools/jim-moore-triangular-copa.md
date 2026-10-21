@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A copa that forms crisp triangular (prism) wraps.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 12"
 buy:

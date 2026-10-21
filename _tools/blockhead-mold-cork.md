@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A cork for Blockhead's Archetype molds, sold singly or as a kit.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 buy:
 - vendor: Olympic Color Rods
   url: https://glasscolor.com/mold-cork

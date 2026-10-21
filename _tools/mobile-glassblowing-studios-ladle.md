@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 6" ladle on a 50" T-handle for emptying a small furnace at the end of a session.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Bowl: 6"
   Handle: 50" T-handle

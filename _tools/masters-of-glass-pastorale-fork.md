@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A stainless steel pastorale fork, with other sizes available on request.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 190 × 1600 mm
   Material: Stainless steel

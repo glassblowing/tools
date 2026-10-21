@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Tweezers with long, fine tines for intricate bits and tight radii.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Handle: 9"
   Tines: 3"

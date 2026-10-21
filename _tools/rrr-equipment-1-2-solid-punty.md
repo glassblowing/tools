@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A standard solid 1/2" bit rod for small punty and bit work.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Body: 1/2" solid
 buy:

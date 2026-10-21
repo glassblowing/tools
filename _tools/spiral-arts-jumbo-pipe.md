@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: The largest pipe Spiral Arts makes, with a reinforced flared head and an extra-long hose grip.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Body: 1-1/8"
   Head: 1-3/4" flared, double-welded

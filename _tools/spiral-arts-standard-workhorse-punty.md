@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A counterweighted punty for 3–4 gather pieces made on a Standard Workhorse pipe.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: PU-SW
   Body: 3/4" chromoly steel (.095" wall) or stainless (.120" wall)

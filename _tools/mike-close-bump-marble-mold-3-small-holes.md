@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A three-cavity graphite marble mold with smaller cavities.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Cavities: 3, small
 buy:

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A single inside-sculpting tool with a 2" hollow steel ball.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Rod: 5/16" stainless
   Ball: 2", hollow steel

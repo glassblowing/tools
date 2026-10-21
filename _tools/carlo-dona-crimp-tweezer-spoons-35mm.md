@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Convex-handle crimp tweezers with spoon plates.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 35 mm
 buy:

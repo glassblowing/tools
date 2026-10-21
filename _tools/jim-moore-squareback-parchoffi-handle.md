@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A small parchoffi with a squareback hinge that keeps the sticks parallel, for straightening bulging cup and vessel walls.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Sticks: Sold separately
 buy:

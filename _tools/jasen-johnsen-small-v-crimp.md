@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A small V crimp for V shapes, faces, and figures.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Ends: 1" × 1.5", stainless
   Overall length: 13.5"

@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A graphite stand that holds up to four mandrels.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Capacity: 4 mandrels
 buy:

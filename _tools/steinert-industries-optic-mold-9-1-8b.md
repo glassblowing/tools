@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 9" cast aluminum optic mold with 8 semi-circular indentations, closed at the bottom.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: 9-1-8B
   Pattern: 8 semi-circular indentations

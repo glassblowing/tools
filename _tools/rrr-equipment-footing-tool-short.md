@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A short hinged cherrywood footing tool, 6" long with 3" panels.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 6"
   Panels: 3"

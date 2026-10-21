@@ -7,7 +7,7 @@ disciplines:
 - flameworking
 summary: Small steel-bladed jacks based on Ivan Smith's liqueur jacks ("pig stickers"), for small, detailed work and lampworking.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: Steel, short
 buy:

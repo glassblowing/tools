@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A heavy cherrywood paddle (5" × 20") with an ergonomic handle, for shaping and loading.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 5" × 20"
   Finish: Beeswax coating (burn off before use)

@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 12" × 24" Carbon X graphite pad.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 12" × 24"
 buy:

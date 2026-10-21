@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Large diamond shears blending the Gaio Arturo and Putsch designs.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 buy:
 - vendor: Watanabe Glass Tools
   url: https://www.glassworkstoolbench.com/watanabeglasstools/p/large-italian-shears

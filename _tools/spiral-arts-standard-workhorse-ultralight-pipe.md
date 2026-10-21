@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A thin-walled, lighter Standard Workhorse with a 1" head, meant for production blowers lifting pipes all day.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: PI-SW-UL
   Body: 3/4" stainless or chromoly steel, .065" wall

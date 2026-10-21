@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Jakobsson's classic oval block, CNC-milled from Swedish alder.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Wood: Swedish alder
   Handle: Removable, on an aluminum bracket with stainless screws

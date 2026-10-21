@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: The medium version of Jim Moore's detachable fin mold, with removable ribs held by a top ring and hose clamp.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 buy:
 - vendor: Olympic Color Rods
   url: https://glasscolor.com/medium-detachable-fin-mold-1

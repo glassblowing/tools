@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A Nortel Mid-Range bench burner fitted with Jasen Johnsen's purpleheart handle and a loop for hanging on a gas saver.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Burner: Nortel Mid-Range
   Handle: Purpleheart, 120 mm

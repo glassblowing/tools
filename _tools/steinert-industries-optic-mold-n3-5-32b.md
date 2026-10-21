@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 3.5" cast aluminum optic mold with 32 pointed ribs, closed at the bottom.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: N3.5-32B
   Pattern: 32 pointed ribs

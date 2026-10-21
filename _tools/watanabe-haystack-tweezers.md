@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: 10.5" tweezers available with bronze or stainless backs.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 10.5"
   Backs: Bronze or stainless

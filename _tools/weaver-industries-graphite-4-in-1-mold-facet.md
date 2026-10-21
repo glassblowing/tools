@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A four-in-one faceted graphite optic mold for lampworking and beads.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Block: 1" × 3" × 3"
 buy:

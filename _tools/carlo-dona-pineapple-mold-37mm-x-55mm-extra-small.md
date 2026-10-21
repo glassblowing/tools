@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A pineapple-pattern mold, 37 mm across and 55 mm tall.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 37 mm diameter × 55 mm tall
 buy:

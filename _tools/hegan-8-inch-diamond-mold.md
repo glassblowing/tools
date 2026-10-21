@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: An 8" investment-cast bronze diamond mold that leaves lens-like windows on the piece.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Points: '16'
   Height: About 8"

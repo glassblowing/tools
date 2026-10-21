@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A sister to the Standard series with a lightened head.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Head: 1.25", 309 stainless
   Shaft: 3/4", 304 stainless, 1/16" wall

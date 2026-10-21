@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A stainless steel tagliol with a 10" paddle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Paddle: 10"
   Material: Stainless steel

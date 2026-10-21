@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 6" × 24" cherry paddle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 6" × 24"
 buy:

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 4" bronze optic mold with narrow-tapered triangular ribs for goblet tops, ornaments, and other small work. It also holds cane for warming in an oven.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Ribs: 12, 14, 16, 18, or 20
   Height: 4"

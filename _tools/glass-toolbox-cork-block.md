@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A dense cork block with handles, handmade in Wiltshire, for shaping glass without marking it.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Size: 200 × 150 × 50 mm
   Sold as: Single or pair

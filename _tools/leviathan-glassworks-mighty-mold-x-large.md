@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A madrona wood mold, made as either a slammer or a rotational mold.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Size: X-Large
   Wood: Madrona

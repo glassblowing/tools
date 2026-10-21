@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 12" × 12" graphite pad for the bench.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 12" × 12"
 buy:

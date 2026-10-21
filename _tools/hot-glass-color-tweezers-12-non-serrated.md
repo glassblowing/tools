@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: 12" tweezers with non-serrated tips.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 12"
   Tips: Non-serrated

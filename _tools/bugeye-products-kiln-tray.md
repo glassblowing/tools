@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A ceramic tray with eight cells that keeps color chunks sorted and upright in the kiln.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Material: Ceramic
   Cells: '8'

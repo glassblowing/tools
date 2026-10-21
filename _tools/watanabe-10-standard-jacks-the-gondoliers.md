@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Large jacks based on a pair of 10.5" Dinos, built to stay precise enough for delicate work at scale.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: About 10-3/4", tool steel
   Handles: 5-1/2"

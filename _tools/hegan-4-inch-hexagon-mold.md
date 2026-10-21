@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 4" bronze mold with six flat sides and an open, flat bottom.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Sides: '6'
   Height: 4"

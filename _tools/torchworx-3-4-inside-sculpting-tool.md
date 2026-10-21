@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 3/4" graphite tool for sculpting from inside a bubble.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 3/4"
 buy:

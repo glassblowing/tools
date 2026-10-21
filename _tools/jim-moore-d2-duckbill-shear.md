@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A duckbill shear with thin, tough D2 blades.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blade: 3" long, 1/8" thick, D2
 buy:

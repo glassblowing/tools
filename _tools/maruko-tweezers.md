@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Maruko tweezers in four lengths, with beak points that grab the glass or smoother flat points.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Lengths: Piccolo 180 mm, Small 225 mm, Medium 275 mm, Large 340 mm
   Points: Beak or flat

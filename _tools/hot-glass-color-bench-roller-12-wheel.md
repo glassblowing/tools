@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 12-wheel bench roller for turning tubing and rod at the torch.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: 1001-B01
 buy:

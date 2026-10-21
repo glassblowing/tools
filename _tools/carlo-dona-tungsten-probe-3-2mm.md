@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 3.2 mm tungsten probe for picking and piercing hot glass.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Diameter: 3.2 mm
 buy:

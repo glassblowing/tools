@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 1/2" graphite push mold with a small tip and a blast shield.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 1/2"
   Tip: Small

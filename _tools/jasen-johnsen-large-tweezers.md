@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: 15" forged tweezers for big work.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 15"
   Material: High-carbon spring steel

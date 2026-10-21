@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Handmade straight glassblowing shears, 290 mm long.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Model: No. 131
   Length: 290 mm

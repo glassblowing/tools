@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 4" cast aluminum optic mold with a 5 sided design, open at the bottom.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: 4-15-5A
   Pattern: 5 sided design

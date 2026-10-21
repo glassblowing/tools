@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A small 2" × 3" graphite paddle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: P23
 buy:

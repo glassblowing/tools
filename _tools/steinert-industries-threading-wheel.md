@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A multi-position benchtop threading wheel for winding threads. Replacement bearings and bushings are available.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 buy:
 - vendor: Steinert Industries
   url: https://products.steinertindustries.com/threading-wheel/

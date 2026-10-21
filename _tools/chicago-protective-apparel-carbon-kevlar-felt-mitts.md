@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Wool-lined mitts of carbon fiber and Kevlar felt for handling hot work.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Lengths: 18" or 23"
   Lining: Wool

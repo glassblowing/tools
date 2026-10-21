@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A wooden mold made to your design; Leviathan quotes it by email.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 buy:
 - vendor: Leviathan GlassWorks
   url: https://leviathanglassworks.com/products/custom-mold

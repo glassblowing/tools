@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A straight 5/32" tungsten rod, used for picking and making holes in hot glass.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Diameter: 5/32"
 buy:

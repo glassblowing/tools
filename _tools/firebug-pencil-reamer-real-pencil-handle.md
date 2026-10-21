@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A pencil reamer set in an actual pencil, in several colors.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: RPT
 buy:

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Avolio jacks with 160 mm blades.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 160 mm
 buy:

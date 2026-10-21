@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 3/4" hollow punty with a step-down head.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Body: 3/4" hollow
   Head: Step down

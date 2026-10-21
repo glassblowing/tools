@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A straight 3/32" tungsten probe with a wood handle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Diameter: 3/32"
 buy:

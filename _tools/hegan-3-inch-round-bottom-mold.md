@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Miniature round-bottom bronze molds with triangular ribs that meet at a point at the bottom.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Ribs: 10, 12, 14, 16, 18, or 20
   Height: 3"

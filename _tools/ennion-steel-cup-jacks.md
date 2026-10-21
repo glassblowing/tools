@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A cross between Ivan Smith's small liqueur jacks and Jim Moore's cup jacks, for cups, ornaments, and other 1–2 gather work.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: About 7.5", steel
 buy:

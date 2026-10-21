@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Metal stamps for hot glass, made in-house at Novotný Glass in Nový Bor.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 buy:
 - vendor: Novotný Glass
   url: https://novotnyglass.com/en/tools

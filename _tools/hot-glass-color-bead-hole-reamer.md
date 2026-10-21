@@ -7,7 +7,7 @@ disciplines:
 - flameworking
 summary: A reamer for cleaning bead holes 3/32" and larger.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Hole size: 3/32" and up
 buy:

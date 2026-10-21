@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: An aluminized hood for head and shoulder coverage when loading or working close to the furnace.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Window: 7" × 11", replaceable Lexan (0647)
   Fit: Hard shell with head ratchet (0647)

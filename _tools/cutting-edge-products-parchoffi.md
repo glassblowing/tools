@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Stainless steel parchoffi (pacioffi) that take wooden rods, for smooth surfaces and flowing curves. A pair of cherry rods is included.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Body: Single piece of stainless steel
   Rod receiver: 5/8"

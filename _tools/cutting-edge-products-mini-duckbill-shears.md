@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A smaller Duckbill made for flameworkers, with the same curved blade, round nose, and consistent cut.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: Curved D2 tool steel, doesn't fully close
   Handles: Small or standard

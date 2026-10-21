@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: General-purpose studio shears for cutting flattened bits and snipping or manipulating hot additions.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 2", 2-1/2", 3", or 3-1/4" (from bolt center)
   Handles: Large (yellow) or small (red)

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A wooden paddle in three sizes.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Small: 325 × 55 mm
   Medium: 370 × 75 mm

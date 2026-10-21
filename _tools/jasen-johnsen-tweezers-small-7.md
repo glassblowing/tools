@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Handmade 7" tweezers with finely finished points for sculptural work.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 7"
 buy:

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: The classic teardrop-shaped "Seattle style" block, the shape the American studio glass movement grew up with.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Sizes: 4–16, 18, and 20 cm across the widest point
   Head: Pacific Northwest bigleaf maple

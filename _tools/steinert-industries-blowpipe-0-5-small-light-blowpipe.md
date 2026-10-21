@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A small pipe for ornaments and other small work.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Head: 0.5", 309 stainless
   Shaft: 1/2", 304 stainless, 1/8" wall

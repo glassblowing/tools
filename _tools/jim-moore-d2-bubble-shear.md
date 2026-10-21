@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A bubble shear with tough D2 blades.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blade: 4" long, D2
 buy:

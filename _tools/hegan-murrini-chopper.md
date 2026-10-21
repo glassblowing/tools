@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A bench chopper that cuts four 1/2" canes at a time into murrine, and doubles as a color bar chopper with an adjustable cutter height.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Capacity: Four 1/2" canes at a time
   Blades: Replaceable, four cutting edges each

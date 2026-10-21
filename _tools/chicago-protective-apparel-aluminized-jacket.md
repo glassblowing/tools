@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 30" jacket of 19 oz aluminized para-aramid blend.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Length: 30"
   Material: 19 oz aluminized para-aramid blend

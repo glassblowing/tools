@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Multi-purpose diamond shears for cutting handles, stems, and bits. Curved, uncut sections near the tips grip pipes and punties, and the pointed tips work as tweezers.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 3", 3-1/4", 4", or 5" (from bolt center)
   Handles: Large (yellow) or small (red); 5" blade small only

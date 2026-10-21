@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Stainless jack handles that hold wooden overlay spades and finishing tools.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   '#A': Small radius, 20 mm inserts
   '#B': Large radius, 20 mm inserts

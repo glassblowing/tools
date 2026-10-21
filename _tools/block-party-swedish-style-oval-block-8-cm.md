@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 8 cm cherrywood oval block in the Swedish style, sold with a handle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 8 cm
   Wood: Cherry

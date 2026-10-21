@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A wooden spade for overlay work, mounted in a jack handle.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   '#1': 225 × 35 mm
   '#2': 260 × 60 mm

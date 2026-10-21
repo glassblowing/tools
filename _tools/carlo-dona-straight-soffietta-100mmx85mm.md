@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A straight soffietta (puffer) for blowing into a piece while it's on the punty.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 100 × 85 mm
 buy:

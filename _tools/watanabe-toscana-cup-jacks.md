@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A cup/goblet hybrid built on the 7.5" standard, with a three-bend trapezoidal strap taken from pre-war Tuscan factory jacks.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: A little over 7"
   Handles: About 4"

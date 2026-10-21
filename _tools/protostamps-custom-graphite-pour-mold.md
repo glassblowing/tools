@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: 'Custom-milled graphite: pocketed pour molds, specialty shapes, or small blow molds, quoted by email.'
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Material: Graphite
 buy:

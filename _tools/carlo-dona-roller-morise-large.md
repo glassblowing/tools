@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A roller for making morise, the pinched decorative trails of Venetian glass.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 buy:
 - vendor: Carlo Donà
   url: https://www.carlodona.com/en/stamps/

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A square 2"-thick cork pad with a handle, for shaping by hand; the largest size Leviathan makes.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Size: 9" × 12" × 2"
   Sold as: Pair or single

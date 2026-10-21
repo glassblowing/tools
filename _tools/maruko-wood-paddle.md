@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A wooden paddle blade, with a separate 160 mm handle available.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Paddle: 15 × 100 × 325 mm
   Handle: 160 mm, sold separately (PDL-H)

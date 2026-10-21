@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: An open graphite ring mold for finishing pieces from 2 to 2.5".
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Range: 2-2.5"
 buy:

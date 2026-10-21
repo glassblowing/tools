@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: An Italian-style counterweighted solid punty on a 3/8" stainless shaft.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 54"
 buy:

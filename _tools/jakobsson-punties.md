@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Made-to-order punties and rods from Jakobsson's own metal shop, in carbon or stainless steel.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Material: Carbon steel or stainless steel
 buy:

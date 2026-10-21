@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 3" graphite ring mold with a long handle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 3"
 buy:

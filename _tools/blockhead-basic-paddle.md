@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A kiln-dried cherry paddle for shaping or as a heat shield, used wet or dry.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Sizes: 4" x 18", 4" x 20", 4" x 24", 4.5" x 18", 4.5" x 20", 4.5" x 24", 5" x 18", 5" x 20", 5" x 24", 5.5" x 20", 5.5" x 24", 6" x 20", 6" x 24"
   Thickness: 1/2"

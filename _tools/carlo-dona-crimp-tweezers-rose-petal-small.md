@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Convex-handle crimp tweezers with rose petal plates.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Plates: 15 × 40 mm
   Handles: 320 mm

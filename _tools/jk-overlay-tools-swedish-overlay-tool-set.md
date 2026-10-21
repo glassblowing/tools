@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Two adjustable stainless handles and four pear-wood inserts for the Swedish overlay technique developed at Orrefors.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Set: 2 handles, 4 wooden inserts
   Handles: Stainless steel, adjustable

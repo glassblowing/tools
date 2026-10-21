@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: 'Maruko''s standard jacks: tall blades of medium thickness, in three blade lengths and several handle lengths.'
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: 200, 230, or 280 mm
   Handles: 120–170 mm

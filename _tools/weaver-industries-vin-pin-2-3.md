@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A graphite vin pin for 2" to 3" work.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Range: 2"–3"
 buy:

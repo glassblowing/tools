@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A slimmed-down cup shear for reaching into tight places, made for Roger Parramore.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: D2 tool steel
   Handles: Small or standard

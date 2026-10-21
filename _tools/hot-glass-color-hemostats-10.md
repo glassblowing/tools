@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: 10" hemostats for holding small parts.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 10"
 buy:

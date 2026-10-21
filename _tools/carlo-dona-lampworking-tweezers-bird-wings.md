@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Lampworking tweezers with bird-wing plates.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 40 or 55 mm
 buy:

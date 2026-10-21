@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: An all-purpose pipe for medium to large pieces.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: PI-XLS
   Body: 7/8" stainless (.120" wall) or chromoly steel (.095" wall)

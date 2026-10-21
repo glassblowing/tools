@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A larger dual-sided carbon weave steamer pad with a cotton insert, for shaping without the smoke.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Size: 8" × 7.5"
   Sides: Two

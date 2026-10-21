@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A wooden block for Graal and Ariel work, made in Fantlab's template shapes and numbered by largest inside diameter in millimeters.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Sizes: Small, medium, large
 buy:

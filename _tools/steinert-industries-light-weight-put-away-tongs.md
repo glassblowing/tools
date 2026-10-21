@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Stainless tongs for putting ornaments and small work in the annealer. They come with high-temperature sleeves.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 20"
   Rod: 1/4" stainless

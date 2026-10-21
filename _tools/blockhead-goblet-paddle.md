@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A narrow kiln-dried cherry paddle for goblet work, used to shape or as a heat shield, wet or dry.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Sizes: 3" x 16", 3" x 18", 3" x 20", 3.5" x 16", 3.5" x 18", 3.5" x 20"
   Thickness: 3/8"

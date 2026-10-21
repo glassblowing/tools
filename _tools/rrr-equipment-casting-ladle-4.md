@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 4" ladle for hot casting or scooping out the furnace.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Bowl: 4"
 buy:

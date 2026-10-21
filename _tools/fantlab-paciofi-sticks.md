@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Wooden paciofi sticks that fit Fantlab's stainless jack handles.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 buy:
 - vendor: Fantlab
   url: https://fantlab.com/paciofi%20sticks.html

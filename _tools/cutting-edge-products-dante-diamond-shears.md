@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: 'Cutting Edge''s most popular shears: light, quick-opening diamond shears with a high capacity, designed with Dante Marioni. Good for small hands.'
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: D2 tool steel
   Handles: Small or standard

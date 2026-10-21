@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 2.5" graphite reamer on an oak handle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: R1
   Reamer: 24.5 × 2.5 mm × 2-1/2" long

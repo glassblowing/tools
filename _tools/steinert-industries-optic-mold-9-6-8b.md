@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 9" cast aluminum optic mold with 8 scalloped ribs, closed at the bottom.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: 9-6-8B
   Pattern: 8 scalloped ribs
@@ -16,10 +16,10 @@ specs:
   Material: Cast aluminum
 buy:
 - vendor: Steinert Industries
-  url: https://products.steinertindustries.com/9-6-8b-optic-mold-for-glassblowing-available-october-2026/
+  url: https://products.steinertindustries.com/9-6-8b-optic-mold-for-glassblowing/
 reviews: []
 image: https://cdn1.bigcommerce.com/server5200/zjkj1e/products/118/images/546/OM968B__21049.1694955566.220.220.jpg?c=2
 image_credit: Steinert Industries
-image_source: https://products.steinertindustries.com/9-6-8b-optic-mold-for-glassblowing-available-october-2026/
+image_source: https://products.steinertindustries.com/9-6-8b-optic-mold-for-glassblowing/
 type: optic-molds
 ---

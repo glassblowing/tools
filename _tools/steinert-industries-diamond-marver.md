@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A cast aluminum marver with a diamond pattern on one side.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 16" × 8" × 1/2"
 buy:

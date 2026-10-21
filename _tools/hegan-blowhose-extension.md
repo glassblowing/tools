@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 6' latex blow hose on a 90° swivel that slides over the pipe's mouthpiece, so you can blow at the bench or glory hole.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   Fits: 1/2" or 3/4" pipes
   Hose: 6', latex

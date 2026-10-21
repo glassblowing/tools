@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 12 mm × 300 mm graphite rod.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: Ø 12 × 300 mm
 buy:

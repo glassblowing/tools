@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A Murano-made blowpipe with a rubber grip, 145 cm long.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Dimensions: 21 × 35 × 1450 mm
 buy:

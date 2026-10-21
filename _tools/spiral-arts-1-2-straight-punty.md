@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A slim rod for bringing bits and handles, which can also stand in as a small punty.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: PU-12
   Body: 1/2"

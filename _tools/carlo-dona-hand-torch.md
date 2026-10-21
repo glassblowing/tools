@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Murano hand torches for spot-heating in the hot shop, from 6 to 64 flames.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Flames: 6, 9, 12, 15, 19, 25, 36, or 64
 buy:

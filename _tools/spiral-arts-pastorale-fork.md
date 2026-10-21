@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A T-handled fork that carries a plate up to 16" long (6" or wider) and sets it down on a standard fire brick.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Size: 60" × 7-1/4"
   Weight: 13 lb

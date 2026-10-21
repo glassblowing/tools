@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A reamer sized to a double shot glass.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: SGRXL
   Reamer: 48 × 32 mm × 2-1/2" long

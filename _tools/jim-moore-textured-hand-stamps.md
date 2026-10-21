@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Hand stamps with a 1" textured pad on a wood handle, in the same 21 patterns as the small crimps.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Handle: 4" wood
   Pad: 1"

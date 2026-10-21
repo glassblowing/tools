@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A graphite marble mold with 10 labeled cavities and a smooth back for marvering.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Cavities: '10'
 buy:

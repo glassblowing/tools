@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 12" cast aluminum optic mold with 12 indentations, open at the bottom.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: 12-2-12A
   Pattern: 12 indentations

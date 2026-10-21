@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A brass flaring tool with four ribs on a wood handle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Ribs: 4, 3" long, 1" wide
 buy:

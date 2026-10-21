@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Straight 5.5" tweezers with tungsten tips.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 5.5"
   Tips: Tungsten

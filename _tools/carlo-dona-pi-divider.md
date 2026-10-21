@@ -7,7 +7,7 @@ disciplines:
 - flameworking
 summary: A divider for spacing cane or stripes evenly around a circumference, in five sizes.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Sizes: Xxsm, Xsm, Sm, Md, Lg
 buy:

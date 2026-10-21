@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: 8" forged tweezers for goblets and small detail work.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 8"
   Material: High-carbon spring steel

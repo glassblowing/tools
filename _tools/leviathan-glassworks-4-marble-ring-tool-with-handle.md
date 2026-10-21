@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 4" madrona ring tool for shaping marbles and spheres, CNC-cut for accuracy.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Diameter: 4"
   Wood: Madrona

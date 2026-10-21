@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Graphite paddles for lampworking in three sizes.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Sizes: 4 × 6 cm, 6 × 8 cm, 10 × 7 cm (stronger)
 buy:

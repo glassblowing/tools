@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A bar (putsjärn) for tapping pieces off the punty.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 buy:
 - vendor: Essemce
   url: https://essemce.se/products

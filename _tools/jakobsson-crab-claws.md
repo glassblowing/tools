@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Wooden crab-claw tools, made to order in Swedish alder.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Wood: Swedish alder
 buy:

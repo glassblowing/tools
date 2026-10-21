@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: An adjustable-height rod holder on a stand, in butterfly or flame shapes.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 buy:
 - vendor: Carlo Donà
   url: https://www.carlodona.com/en/lampworking/

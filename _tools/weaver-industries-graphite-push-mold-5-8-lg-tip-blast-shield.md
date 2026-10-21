@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 5/8" graphite push mold with a large tip and a blast shield.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Size: 5/8"
   Tip: Large

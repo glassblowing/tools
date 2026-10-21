@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A bent 3/32" tungsten rake with a wood handle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Diameter: 3/32"
 buy:

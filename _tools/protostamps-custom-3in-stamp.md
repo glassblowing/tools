@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: The largest custom brass stamp Protostamps cuts, made from your logo or design.
 added: 2026-10-01
-last_checked: 2026-10-01
+last_checked: 2026-10-20
 specs:
   Size: 73.66 mm (2.9 in)
   Material: Brass

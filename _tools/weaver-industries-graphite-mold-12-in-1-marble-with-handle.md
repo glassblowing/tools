@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A 12-cavity graphite marble mold with a handle.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Cavities: '12'
 buy:

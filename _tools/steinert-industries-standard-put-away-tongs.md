@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Stainless tongs for putting heavier pieces in the annealer. They come with high-temperature sleeves.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Length: 23"
   Rod: 3/8" stainless

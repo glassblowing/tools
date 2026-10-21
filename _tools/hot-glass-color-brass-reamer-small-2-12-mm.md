@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A small brass reamer covering 2 to 12 mm.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Range: 2–12 mm
 buy:

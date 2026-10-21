@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Graphite tongs for carrying marbles from 3/4" to about 2-1/2" from the torch to the kiln.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Model: MT
 buy:

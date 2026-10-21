@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Thin, delicate trim shears designed with boro artist Salt. They use Cutting Edge's thinnest D2 blades, so they fit tiny spaces without chilling the glass.
 added: 2026-09-30
-last_checked: 2026-09-30
+last_checked: 2026-10-20
 specs:
   Blades: Thin D2 tool steel
   Handles: Small or standard

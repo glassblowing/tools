@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A wooden finishing tool that pairs with the overlay spades, mounted in a jack handle.
 added: 2026-10-02
-last_checked: 2026-10-02
+last_checked: 2026-10-20
 specs:
   '#A': 'Fits overlay spades #1 and #2'
   '#B': 'Fits overlay spade #3'
