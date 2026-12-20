@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Ferro plates in two sizes.
 added: 2026-10-01
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Sizes: 6" × 12" × 3/8", 8" × 18" × 3/8"
 buy:

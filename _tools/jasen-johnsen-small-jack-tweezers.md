@@ -7,7 +7,7 @@ disciplines:
 - flameworking
 summary: 11" jack tweezers for quick, fine lines like feathers and leaves. Also popular with lampworkers.
 added: 2026-09-30
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Length: 11"
   Material: High-carbon spring steel

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A medium cherry wood paddle, handmade and branded in Glass Toolbox's Wiltshire workshop.
 added: 2026-10-02
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Wood: Cherry
   Paddle: 330 × 95 mm

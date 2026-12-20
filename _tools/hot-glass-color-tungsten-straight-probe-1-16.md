@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A straight 1/16" tungsten probe with a wood handle.
 added: 2026-09-30
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Diameter: 1/16"
 buy:

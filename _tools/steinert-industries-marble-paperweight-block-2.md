@@ -10,10 +10,7 @@ last_checked: 2026-10-20
 specs:
   Size: 2"
   Material: Steel
-buy:
-- vendor: Steinert Industries
-  url: https://products.steinertindustries.com/2-marble-and-paperweight-block-unavailable/
-  note: Listed as unavailable at last check
+buy: []
 reviews: []
 image: https://cdn2.bigcommerce.com/server5200/zjkj1e/products/63/images/156/MarbleBlock__85333.1349725368.220.220.gif?c=2
 image_credit: Steinert Industries

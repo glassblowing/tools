@@ -14,9 +14,7 @@ specs:
   Top opening: 1-3/4"
   Bottom: Closed
   Material: Cast aluminum
-buy:
-- vendor: Steinert Industries
-  url: https://products.steinertindustries.com/n3-d-12b-optic-mold-for-glassblowing/
+buy: []
 reviews: []
 image: https://cdn2.bigcommerce.com/server5200/zjkj1e/products/83/images/193/N3_D_12B_side__66036.1349729602.220.220.gif?c=2
 image_credit: Steinert Industries

@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: 6" straight reverse-action tweezers that stay closed until squeezed.
 added: 2026-09-30
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Model: EQ070
 buy:

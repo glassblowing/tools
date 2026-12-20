@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A solid 10 mm counterweighted punty sized for delicate cup work.
 added: 2026-09-30
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Model: PU-TEN
   Body: Solid 10 mm steel, counterweighted

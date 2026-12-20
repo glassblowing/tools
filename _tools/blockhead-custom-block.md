@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: 'A block made to your spec: an existing shape resized or reshaped, or an entirely new design, carved after you approve a digital proof.'
 added: 2026-09-30
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Head: Pacific Northwest bigleaf maple
   Handle: Purpleheart

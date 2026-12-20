@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Handmade straight glassblowing shears, 190 mm long.
 added: 2026-10-02
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Model: No. 112
   Length: 190 mm

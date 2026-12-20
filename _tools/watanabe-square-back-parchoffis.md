@@ -10,9 +10,7 @@ last_checked: 2026-10-20
 specs:
   Blades: Grooved ("licorice stick") or smooth
   Handles: Long or short
-buy:
-- vendor: Watanabe Glass Tools
-  url: https://www.glassworkstoolbench.com/watanabeglasstools/p/square-back-parchoffis
+buy: []
 reviews: []
 image: https://images.squarespace-cdn.com/content/v1/679f868069bf2a576ba4d6b3/1c3fe2fd-5ae2-431d-afc7-b77af1d6c533/IMG_6302.jpg?format=1000w
 image_credit: Watanabe Glass Tools

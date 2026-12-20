@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Graphite punty molds, top and bottom, for a heart.
 added: 2026-10-02
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Series: Archetype
   Material: Graphite

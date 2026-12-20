@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A smaller pair of Murano-forged jacks for detail work and smaller pieces.
 added: 2026-09-29
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 buy:
 - vendor: Carlo Donà
   url: https://www.carlodona.com/en/jacks/

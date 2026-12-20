@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 6" cast aluminum optic mold with 24 pointed ribs, closed at the bottom.
 added: 2026-09-30
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Model: 6-3-24B
   Pattern: 24 pointed ribs

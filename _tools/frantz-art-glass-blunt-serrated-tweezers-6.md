@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: 6" tweezers with blunt, serrated tips.
 added: 2026-09-30
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Length: 6"
 buy:
