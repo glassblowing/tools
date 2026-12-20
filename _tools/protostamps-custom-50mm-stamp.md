@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A custom brass or graphite stamp from your logo or design, sized for large cup bottoms and flat ornaments.
 added: 2026-10-01
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Size: 50 mm
   Material: Brass or graphite

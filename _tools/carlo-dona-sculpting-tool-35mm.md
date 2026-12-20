@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A sculpting tool with a 35 mm ball end.
 added: 2026-09-30
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Ball: 35 mm
 buy:

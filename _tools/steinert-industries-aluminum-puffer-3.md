@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A two-part aluminum puffer, handy when working alone. The head also detaches to use on an air hose or a straight shaft.
 added: 2026-09-30
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Cone: 3"
   Material: Aluminum

@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A large vermiculite-impregnated pad to knock finished pieces off onto, rated to 2000°F.
 added: 2026-10-01
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Size: 16" × 24"
   Rated to: 2000°F

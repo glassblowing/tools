@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: An Archetype mold for an Irish stout glass, in wood or graphite.
 added: 2026-10-02
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Series: Archetype
   Material: Hardwood or Graphite

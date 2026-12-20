@@ -10,10 +10,7 @@ last_checked: 2026-10-20
 specs:
   Size: 3.5"
   Material: Steel
-buy:
-- vendor: Steinert Industries
-  url: https://products.steinertindustries.com/3-5-marble-and-paperweight-block-unavailable/
-  note: Listed as unavailable at last check
+buy: []
 reviews: []
 image: https://cdn2.bigcommerce.com/server5200/zjkj1e/products/66/images/159/MarbleBlock__16747.1349725571.220.220.gif?c=2
 image_credit: Steinert Industries

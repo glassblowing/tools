@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A stainless hollow punty with good balance and a smooth transition from pipe to punty, with a stop collar and grip.
 added: 2026-09-30
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Length: 54"
 buy:

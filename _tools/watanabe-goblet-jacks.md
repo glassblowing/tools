@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Goblet jacks with a traditional Italian profile and a longer blade than square-back designs, for precise stem and goblet work.
 added: 2026-09-30
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Finish: Black patina or brushed natural
 buy:

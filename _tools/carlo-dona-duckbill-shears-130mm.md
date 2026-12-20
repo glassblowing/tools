@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: Duckbill trim shears with 130 mm blades.
 added: 2026-09-30
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Blades: 130 mm
 buy:

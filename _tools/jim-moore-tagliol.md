@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A tagliol for sculpting solid areas without chilling the surface much.
 added: 2026-09-30
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Sizes: Small 12-1/2" (6-1/2" blade), large 15-1/2" (8-1/2" blade)
 buy:

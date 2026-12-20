@@ -13,8 +13,6 @@ buy:
 - vendor: Jim Moore Glass Tools
   url: https://www.toolsforglass.com/Shears.html
 - vendor: Olympic Color Rods
-  url: https://glasscolor.com/cup-shear
-- vendor: Olympic Color Rods
   url: https://glasscolor.com/cup-shear-compact
   note: Compact
 reviews: []

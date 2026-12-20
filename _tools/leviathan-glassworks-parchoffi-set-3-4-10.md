@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A fine-grade cherry parchoffi set.
 added: 2026-10-01
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Size: 3/4" × 10" overall
   Wood: Cherry, fine grade

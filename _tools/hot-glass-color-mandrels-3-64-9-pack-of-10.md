@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: Ten 3/64" bead mandrels, 9" long.
 added: 2026-09-30
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Diameter: 3/64"
   Length: 9"

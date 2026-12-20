@@ -1,7 +1,7 @@
 {
  "https://bcmetalworking.com/catalog/": {
   "modified": "Sun, 08 Feb 2026 05:56:48 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://bcmetalworking.com/product/gift-card/": "Gift Card",
    "https://bcmetalworking.com/product/john-moran-taglio/": "John Moran Taglio",
@@ -26,8 +26,8 @@
   }
  },
  "https://ennionglasstools.com/collections/other-stuff": {
-  "etag": "W/\"page_cache:66462286019:ProductListController:d52c1a890156d297f2aaed18d1716425\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"sfr:computation:v2:6b3ec322ef01fa8a8c16e59a6b285b76d6001ea54c16b36fbee6040c164b7eb0\"",
+  "checked": "2026-12-09",
   "items": {
    "https://ennionglasstools.com/products/screw-on-pacioffi-parchoffi-handles": "Screw on Pacioffi (parchoffi) handles",
    "https://ennionglasstools.com/products/pacioffi-handles-parchoffi": "Pacioffi handles (parchoffi)",
@@ -55,14 +55,14 @@
  "https://essemce.se/onewebmedia/Essemce%20Pricelist.pdf": {
   "etag": "\"37f0a-654fd4ed556ad\"",
   "modified": "Wed, 24 Jun 2026 10:26:26 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {},
   "text": "b78dbfbd5c02"
  },
  "https://essemce.se/products": {
   "etag": "W/\"2bedf-654fe96f9dfc8-gzip\"",
   "modified": "Wed, 24 Jun 2026 11:58:11 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://essemce.se/": "",
    "https://essemce.se/services": "Services",
@@ -76,7 +76,7 @@
  "https://fantlab.com/custom%20blocks.html": {
   "etag": "W/\"9338-6563d9b44d267-gzip\"",
   "modified": "Fri, 10 Jul 2026 08:34:18 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://fantlab.com/": "Home",
    "https://fantlab.com/molds.html": "molds",
@@ -100,7 +100,7 @@
  "https://fantlab.com/foot%20tools.html": {
   "etag": "W/\"da5b-6563d99d40094-gzip\"",
   "modified": "Fri, 10 Jul 2026 08:33:54 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://fantlab.com/": "Home",
    "https://fantlab.com/molds.html": "molds",
@@ -124,7 +124,7 @@
  "https://fantlab.com/graal%20%26%20ariel%20blocks.html": {
   "etag": "W/\"a0e9-6563d9d480c92-gzip\"",
   "modified": "Fri, 10 Jul 2026 08:34:52 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://fantlab.com/": "Home",
    "https://fantlab.com/molds.html": "molds",
@@ -148,7 +148,7 @@
  "https://fantlab.com/molds.html": {
   "etag": "W/\"318ee-6563d99d408bf-gzip\"",
   "modified": "Fri, 10 Jul 2026 08:33:54 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://fantlab.com/": "Home",
    "https://fantlab.com/contact2.html": "Contact",
@@ -172,7 +172,7 @@
  "https://fantlab.com/optic%20blocks.html": {
   "etag": "W/\"ded4-6563d98861a41-gzip\"",
   "modified": "Fri, 10 Jul 2026 08:33:32 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://fantlab.com/": "Home",
    "https://fantlab.com/molds.html": "molds",
@@ -196,7 +196,7 @@
  "https://fantlab.com/overlay%20tools.html": {
   "etag": "W/\"116b1-6563d96c6f61b-gzip\"",
   "modified": "Fri, 10 Jul 2026 08:33:02 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://fantlab.com/": "Home",
    "https://fantlab.com/molds.html": "molds",
@@ -220,7 +220,7 @@
  "https://fantlab.com/paciofi%20sticks.html": {
   "etag": "W/\"8742-6563d9d48338b-gzip\"",
   "modified": "Fri, 10 Jul 2026 08:34:52 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://fantlab.com/": "Home",
    "https://fantlab.com/molds.html": "molds",
@@ -244,7 +244,7 @@
  "https://fantlab.com/paddles%20and%20mold%20board.html": {
   "etag": "W/\"a3d3-6563d9d4827d2-gzip\"",
   "modified": "Fri, 10 Jul 2026 08:34:52 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://fantlab.com/": "Home",
    "https://fantlab.com/molds.html": "molds",
@@ -268,7 +268,7 @@
  "https://fantlab.com/pipe%20cooler.html": {
   "etag": "W/\"bbd4-6563d95a764de-gzip\"",
   "modified": "Fri, 10 Jul 2026 08:32:44 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://fantlab.com/": "Home",
    "https://fantlab.com/molds.html": "molds",
@@ -292,7 +292,7 @@
  "https://fantlab.com/standard%20blocks.html": {
   "etag": "W/\"cfb0-6563d95a7613f-gzip\"",
   "modified": "Fri, 10 Jul 2026 08:32:44 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://fantlab.com/": "Home",
    "https://fantlab.com/molds.html": "molds",
@@ -314,7 +314,7 @@
   "text": "101ea0325daf"
  },
  "https://glasscolor.com/tools/blocks/blockhead-blocks": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://glasscolor.com/": "",
    "https://glasscolor.com/glass-products": "Glass Products",
@@ -362,6 +362,7 @@
    "https://glasscolor.com/glass-products/dichroic-glass/dichroic-frit-flakes": "Dichroic Frit Flakes",
    "https://glasscolor.com/glass-products/furnace-glass": "Furnace Glass",
    "https://glasscolor.com/glass-products/furnace-glass/spruce-pine-batch": "Spruce Pine Batch",
+   "https://glasscolor.com/glass-products/furnace-glass/oceanside-nuggets": "Oceanside Nuggets",
    "https://glasscolor.com/glass-products/furnace-glass/bomma-cullet": "Bomma Cullet",
    "https://glasscolor.com/glass-products/metal-leaf": "Metal Leaf",
    "https://glasscolor.com/glass-products/metal-leaf/gold": "Gold",
@@ -549,10 +550,10 @@
    "https://glasscolor.com/returns": "Returns",
    "https://glasscolor.com/reward-points/": "Earn Fritcoin when you spend."
   },
-  "text": "bca2d413ebf6"
+  "text": "0d3f5058e422"
  },
  "https://glasscolor.com/tools/hand-tools/jim-moore-tools": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://glasscolor.com/": "",
    "https://glasscolor.com/glass-products": "Glass Products",
@@ -600,6 +601,7 @@
    "https://glasscolor.com/glass-products/dichroic-glass/dichroic-frit-flakes": "Dichroic Frit Flakes",
    "https://glasscolor.com/glass-products/furnace-glass": "Furnace Glass",
    "https://glasscolor.com/glass-products/furnace-glass/spruce-pine-batch": "Spruce Pine Batch",
+   "https://glasscolor.com/glass-products/furnace-glass/oceanside-nuggets": "Oceanside Nuggets",
    "https://glasscolor.com/glass-products/furnace-glass/bomma-cullet": "Bomma Cullet",
    "https://glasscolor.com/glass-products/metal-leaf": "Metal Leaf",
    "https://glasscolor.com/glass-products/metal-leaf/gold": "Gold",
@@ -794,7 +796,7 @@
    "https://glasscolor.com/returns": "Returns",
    "https://glasscolor.com/reward-points/": "Earn Fritcoin when you spend."
   },
-  "text": "cba582ff9a4d"
+  "text": "043227e7bf3c"
  },
  "https://hotglasscolor.com/collections/blocks": {
   "etag": "W/\"page_cache:83338952997:ProductListController:b953f917b5b6725cf94a995a1833a60f\"",
@@ -913,52 +915,53 @@
   }
  },
  "https://hotglasscolor.com/collections/graphite-tools": {
-  "etag": "W/\"page_cache:83338952997:ProductListController:a5fb7ff2b03907987b77810634d710b3\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"sfr:computation:v2:3e254989d4a0798ca1480f0aa479daf97b4b62401a773eda8348576da661d376\"",
+  "checked": "2026-12-09",
   "items": {
    "https://hotglasscolor.com/products/firebug-pencil-reamer-real-pencil-handle": "Firebug Pencil Reamer - Real Pencil Handle",
    "https://hotglasscolor.com/products/firebug-not-pencil-reamer": "Firebug Not Pencil Reamer",
    "https://hotglasscolor.com/products/5-16-graphite-reamer-w-short-handle": "Torchworx - 5/16\" Graphite Reamer w/ Short Handle",
    "https://hotglasscolor.com/products/12-in-1-marble-mold-whandle": "Graphite Mold 12 in 1 Marble with Handle",
+   "https://hotglasscolor.com/products/firebug-2-x-3-graphite-paddle": "Firebug 2\" x 3\" Graphite Paddle",
    "https://hotglasscolor.com/products/tptmarble-mold-38-12-58-dc": "Graphite Mold Marble 3/8\", 1/2\", 5/8\" TPT",
    "https://hotglasscolor.com/products/graphite-pad-12-x-8-x-8": "Graphite Pad 1/2\" - 8x8\"",
-   "https://hotglasscolor.com/products/firebug-2-x-3-graphite-paddle": "Firebug 2\" x 3\" Graphite Paddle",
+   "https://hotglasscolor.com/products/firebug-1-graphite-marble-tongs": "Firebug 1\" Graphite Marble Tongs",
    "https://hotglasscolor.com/products/firebug-2-5-graphite-reamer": "Firebug 2.5\" Graphite Reamer",
    "https://hotglasscolor.com/products/graphite-rod-34-weaver": "Parchoffi Sticks- Graphite Rod",
-   "https://hotglasscolor.com/products/firebug-1-graphite-marble-tongs": "Firebug 1\" Graphite Marble Tongs",
+   "https://hotglasscolor.com/products/firebug-3-x-6-graphite-paddle": "Firebug 3\" x 6\" Graphite Paddle",
    "https://hotglasscolor.com/products/3-ring-mold-with-long-handle": "Torchworx - 3\" Ring Mold with Long Handle",
    "https://hotglasscolor.com/products/3d-arrowhead-38x2x2": "3D Arrowhead Push Mold 3/8\"x2x2",
+   "https://hotglasscolor.com/products/graphite-carbon-felt-14-x-8": "Graphite Carbon Felt 1/4\" x 8\"",
    "https://hotglasscolor.com/products/glass-bead-pointer-tool-1-dc": "Glass Bead Pointer Tool 1  DC",
    "https://hotglasscolor.com/products/firebug-3-graphite-reamer": "Firebug 3\" Graphite Reamer",
-   "https://hotglasscolor.com/products/firebug-3-x-6-graphite-paddle": "Firebug 3\" x 6\" Graphite Paddle",
    "https://hotglasscolor.com/products/firebug-1-graphite-marble-forming-tool": "Firebug 1\" Graphite Marble Forming Tool",
    "https://hotglasscolor.com/products/firebug-5-8-short-graphite-reamer": "Firebug 5/8\" Short Graphite Reamer",
    "https://hotglasscolor.com/products/griffin-14mm-female-jointholdin": "Griffin Glass Tools Female Joint Holder, 14mm",
    "https://hotglasscolor.com/products/graphite-mold-10-in-1-marble-marver": "Graphite Mold 10 in 1 Marble Marver",
+   "https://hotglasscolor.com/products/4-in-1-optic-mold": "4-in-1 Optic Mold",
+   "https://hotglasscolor.com/products/graphite-rod-1-2-x-12": "Graphite Rod 1/2\" x 12\"",
    "https://hotglasscolor.com/products/firebug-3-4-graphite-marble-forming-tool": "Firebug 3/4\" Graphite Marble Forming Tool",
    "https://hotglasscolor.com/products/firebug-3-round-graphite-masher": "Firebug 3\" Round Graphite Masher",
    "https://hotglasscolor.com/products/firebug-5-8-mini-graphite-masher": "Firebug 5/8\" Mini Graphite Masher",
    "https://hotglasscolor.com/products/firebug-big-3-graphite-reamer": "Firebug Big 3\" Graphite Reamer",
+   "https://hotglasscolor.com/products/graphite-paddle-w-rounded-edge-2-x-4": "Torchworx - Graphite Paddle with Rounded Edge, 2\" x 4\"",
    "https://hotglasscolor.com/products/graphite-paddle-med-w-long-handle": "Torchworx - Graphite Paddle, 2\" x 4\"",
    "https://hotglasscolor.com/products/graphite-paddle-3x6-ultimate-80002259-1561747651": "Graphite Paddle, 3\"x6\" Ultimate",
    "https://hotglasscolor.com/products/mushroom-push-mold": "Graphite Push Mold Mushroom",
-   "https://hotglasscolor.com/products/graphite-carbon-felt-14-x-8": "Graphite Carbon Felt 1/4\" x 8\"",
    "https://hotglasscolor.com/products/bs-12-graphite-premium-lg-tip": "Graphite Push Mold 1/2\" Lg Tip - Blast Shield",
    "https://hotglasscolor.com/products/parallel-closing-flateners": "Masher - Parallel Closing Flattener",
    "https://hotglasscolor.com/products/graphite-reamer-10-25mm-black": "Graphite Reamer 10-25mm black",
+   "https://hotglasscolor.com/products/graphite-rod-3-8": "Graphite Rod 3/8\" x 12\"",
    "https://hotglasscolor.com/products/graphite-sculpting-knife": "Graphite Sculpting Knife",
-   "https://hotglasscolor.com/products/4-in-1-optic-mold": "4-in-1 Optic Mold",
    "https://hotglasscolor.com/products/graphite-finish-ring-mold-2-5-3": "Graphite Finish Ring Mold 2.5-3",
    "https://hotglasscolor.com/products/graphite-finish-ring-mold-2-2-5": "Graphite Finish Ring Mold 2-2.5",
    "https://hotglasscolor.com/products/graphite-shaper-mikey": "Graphite shaper- Mikey",
-   "https://hotglasscolor.com/products/graphite-rod-1-2-x-12": "Graphite Rod 1/2\" x 12\"",
    "https://hotglasscolor.com/products/firebug-12-hole-tool-rack": "Firebug 12 Hole Tool Rack",
    "https://hotglasscolor.com/products/firebug-2-graphite-masher": "Firebug 2\" Graphite Masher",
    "https://hotglasscolor.com/products/torchworx-1-2-inside-sculpting-tool-w-wood-handle": "Torchworx - 1/2\" Inside Sculpting Tool with Wood Handle",
    "https://hotglasscolor.com/products/torchworx-3-4-inside-sculpting-tool": "Torchworx - 3/4\" Inside Sculpting Tool",
    "https://hotglasscolor.com/products/torchworx-9-16-inside-sculpting-tool": "Torchworx - 9/16\" Inside Sculpting Tool",
    "https://hotglasscolor.com/products/2-ring-mold-with-long-handle": "Torchworx - 2\" Ring Mold with Long Handle",
-   "https://hotglasscolor.com/products/graphite-paddle-w-rounded-edge-2-x-4": "Torchworx - Graphite Paddle with Rounded Edge, 2\" x 4\"",
    "https://hotglasscolor.com/products/3-8-sofietta-bent": "Torchworx - 3/8\" Graphite Sofietta, Bent",
    "https://hotglasscolor.com/products/3-4-sofietta-straight": "Torchworx -  3/4\" Graphite Sofietta, Straight",
    "https://hotglasscolor.com/products/hex-reamer-head-only": "Torchworx - Hex Reamer (Head Only)",
@@ -970,7 +973,6 @@
    "https://hotglasscolor.com/products/leaf-push-mold-34x1": "Graphite Leaf Push Mold 3/4 x 1\"",
    "https://hotglasscolor.com/products/graphite-pad-38x-4x4": "Graphite Pad 3/8\" - 4x4\"",
    "https://hotglasscolor.com/products/graphite-rod-1-4": "Graphite Rod 1/4\" x 12\"",
-   "https://hotglasscolor.com/products/graphite-rod-3-8": "Graphite Rod 3/8\" x 12\"",
    "https://hotglasscolor.com/products/4-in-1-optic-mold-card-symb-dc": "4 Card Symbol- Graphite Mold",
    "https://hotglasscolor.com/products/firebug-8-hole-tool-rack": "Firebug 8 Hole Tool Rack",
    "https://hotglasscolor.com/products/firebug-graphite-xl-shot-glass-reamer": "Firebug Graphite XL Shot Glass Reamer",
@@ -1287,22 +1289,22 @@
   }
  },
  "https://hotglasscolor.com/collections/hotshop-tools": {
-  "etag": "W/\"page_cache:83338952997:ProductListController:f003c1076341d561c0dcea5ac7c6551b\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"sfr:computation:v2:9f11786e4b15fbf05757e2c07c59a3d7e5cc69ab0cd596edd964bed9a16f8064\"",
+  "checked": "2026-12-09",
   "items": {
    "https://hotglasscolor.com/products/dd": "Red Hot Metal Dante Diamond Shears",
    "https://hotglasscolor.com/products/bees-wax": "Bees Wax Cake",
    "https://hotglasscolor.com/products/knock-off-pad-12x12": "Leviathan GlassWorks Knock-off Pad, 12\"x10\"",
    "https://hotglasscolor.com/products/newspaper-koozie-9x9": "Newspaper Koozie 9\"x9\"",
-   "https://hotglasscolor.com/products/grabber-clawedhg-with-handles": "Jasen Johnsen Clawed Grabber, with handles",
    "https://hotglasscolor.com/products/bcbo": "Red Hot Metal Big/Combo Diamond Shears",
-   "https://hotglasscolor.com/products/tweezers-med": "Jasen Johnsen Tweezers, Md 11\"",
+   "https://hotglasscolor.com/products/grabber-clawedhg-with-handles": "Jasen Johnsen Clawed Grabber, with handles",
    "https://hotglasscolor.com/products/knock-off-pad-15x25": "Leviathan GlassWorks Knock-off Pad, 16\"x24\"",
+   "https://hotglasscolor.com/products/tweezers-med": "Jasen Johnsen Tweezers, Md 11\"",
    "https://hotglasscolor.com/products/flat-crimp-tweezer-small-copy": "Jasen Johnsen Flat Crimp Tweezer",
-   "https://hotglasscolor.com/products/tweezers-small-7": "Jasen Johnsen Tweezers, Sm 7\"",
-   "https://hotglasscolor.com/products/tagliol-medium-6-blade-copy": "Jasen Johnsen Tagliol -Square Blade",
-   "https://hotglasscolor.com/products/bee-carnuba-wax-cake": "Bee-Carnuba Wax Cake",
    "https://hotglasscolor.com/products/tagliol-large-8-blade": "Jasen Johnsen Tagliol - Round Blade",
+   "https://hotglasscolor.com/products/tweezers-small-7": "Jasen Johnsen Tweezers, Sm 7\"",
+   "https://hotglasscolor.com/products/bee-carnuba-wax-cake": "Bee-Carnuba Wax Cake",
+   "https://hotglasscolor.com/products/tagliol-medium-6-blade-copy": "Jasen Johnsen Tagliol -Square Blade",
    "https://hotglasscolor.com/products/cherrywood-paddle-co-paddle-4x18": "Cherrywood Paddle Co- Paddle, 4\"x18\"",
    "https://hotglasscolor.com/products/cherrywood-paddle-co-paddle-5x18": "Cherrywood Paddle Co- Paddle, 5\"x18\"",
    "https://hotglasscolor.com/products/db": "Red Hot Metal Regular Duckbill Shears",
@@ -1310,11 +1312,11 @@
    "https://hotglasscolor.com/products/cherrywood-paddle-co-paddle-5x21": "Cherrywood Paddle Co- Paddle, 5\"x20\"",
    "https://hotglasscolor.com/products/leviathan-glassworks-tong-covers-small": "Leviathan GlassWorks Tong Covers, Small",
    "https://hotglasscolor.com/products/sculpting-knife": "Jasen Johnsen Sculpting Knife",
-   "https://hotglasscolor.com/products/leviathan-glassworks-tong-covers-large": "Leviathan GlassWorks Tong Covers, Large",
    "https://hotglasscolor.com/products/mini-duckbill-shear": "Red Hot Metal Mini Duckbill Shears",
+   "https://hotglasscolor.com/products/leviathan-glassworks-tong-covers-large": "Leviathan GlassWorks Tong Covers, Large",
+   "https://hotglasscolor.com/products/cherrywood-paddle-co-paddle-4x20": "Cherrywood Paddle Co- Paddle, 4\"x20\"",
    "https://hotglasscolor.com/products/tungstun-pick-tool-w-probe-copy": "Jasen Johnsen Tungsten Pick Tool with Probe",
    "https://hotglasscolor.com/products/carlo-dona-straight-shears-50mm": "Carlo Donà Straight Shears- 50mm, Thin",
-   "https://hotglasscolor.com/products/cherrywood-paddle-co-paddle-4x20": "Cherrywood Paddle Co- Paddle, 4\"x20\"",
    "https://hotglasscolor.com/products/ssco": "Red Hot Metal Straight Shears, Small",
    "https://hotglasscolor.com/products/msco": "Red Hot Metal Straight Shears, Medium",
    "https://hotglasscolor.com/products/pb": "Red Hot Metal Parrot Bill Shears",
@@ -1323,51 +1325,52 @@
    "https://hotglasscolor.com/products/inside-sculpting-tool-1-ball-copy": "Jasen Johnsen Inside Sculpting Tool - 1\" Ball",
    "https://hotglasscolor.com/products/pacioffis-c-blades": "Red Hot Metal Parcioffi Cherrywood Rods",
    "https://hotglasscolor.com/products/straight-shears-large": "Red Hot Metal Straight Shears, Large",
+   "https://hotglasscolor.com/products/c-dona-diamond-shears-110mm-st": "Carlo Donà Diamond Shears, 110mm",
+   "https://hotglasscolor.com/products/cherrywood-paddle-co-paddle-6x24": "Cherrywood Paddle Co- Paddle, 6\"x24\"",
+   "https://hotglasscolor.com/products/jacks-medium": "Jasen Johnsen Jacks, Medium",
    "https://hotglasscolor.com/products/bc-metalworking-tweezers-regular": "BC Metalworking Tweezers, Regular",
+   "https://hotglasscolor.com/products/dona-thin-shears": "Carlo Donà Straight Shears- 40 mm, Thin",
    "https://hotglasscolor.com/products/inside-sculpting-tool-1-5-bal": "Jasen Johnsen Inside Sculpting Tool - 1.5\" Ball",
    "https://hotglasscolor.com/products/v-angle-crimp-tweezer": "Jasen Johnsen V-Angle Crimp Tweezers",
-   "https://hotglasscolor.com/products/cherrywood-paddle-co-paddle-6x24": "Cherrywood Paddle Co- Paddle, 6\"x24\"",
-   "https://hotglasscolor.com/products/c-dona-diamond-shears-110mm-st": "Carlo Donà Diamond Shears, 110mm",
-   "https://hotglasscolor.com/products/dona-thin-shears": "Carlo Donà Straight Shears- 40 mm, Thin",
+   "https://hotglasscolor.com/products/carlo-dona-diamond-shears-95mm-sm-handle_85960": "Carlo Donà Diamond Shears, 95mm",
    "https://hotglasscolor.com/products/carlo-dona-pi-divider": "Carlo Donà Pi Divider",
    "https://hotglasscolor.com/products/cherrywood-paddle-co-paddle-3x18": "Cherrywood Paddle Co- Paddle, 3\"x18\"",
    "https://hotglasscolor.com/products/pacioffis-hinge-only": "Red Hot Metal Parcioffi Hinge",
    "https://hotglasscolor.com/products/inside-sculpting-tools-small-size-5pc-set": "Jasen Johnsen Inside Sculpting Tools, 5pc Set - Sm Handle",
    "https://hotglasscolor.com/products/tweezers-large-15": "Jasen Johnsen Tweezers, Lg 15\"",
-   "https://hotglasscolor.com/products/carlo-dona-diamond-shears-95mm-sm-handle_85960": "Carlo Donà Diamond Shears, 95mm",
+   "https://hotglasscolor.com/products/c-dona-straight-shears-100mm-st": "Carlo Donà Straight Shears 100mm",
    "https://hotglasscolor.com/products/c-dona-duck-bill-shears-50mm-sm": "Carlo Donà Duckbill Shears, 50mm",
-   "https://hotglasscolor.com/products/jacks-medium": "Jasen Johnsen Jacks, Medium",
    "https://hotglasscolor.com/products/bc-metalworking-tweezers-extra-small": "BC Metalworking Tweezers, Extra Small",
    "https://hotglasscolor.com/products/c-dona-straight-shears-60mm-sh-800024d5-1704391334": "Carlo Donà Straight Shears 60mm",
    "https://hotglasscolor.com/products/paddle-dry-lv-5-x-18": "Leviathan GlassWorks Paddle - Dry - LV - 5\" x 18\"",
    "https://hotglasscolor.com/products/carlo-dona-tweezers-sm-convex_85974": "Carlo Donà Convex Tweezers, Small",
    "https://hotglasscolor.com/products/tongs-small-replacement-kevlar-sleeves": "Tongs - Small - Replacement Kevlar Sleeves",
-   "https://hotglasscolor.com/products/c-dona-straight-shears-100mm-st": "Carlo Donà Straight Shears 100mm",
    "https://hotglasscolor.com/products/bc-metalworking-tweezers-jacks": "BC Metalworking Tweezer, Jacks",
    "https://hotglasscolor.com/products/paddle-dry-lv-6-x-20": "Leviathan GlassWorks Paddle - Dry - LV - 6\" x 20\"",
+   "https://hotglasscolor.com/products/carlo-dona-tweezers-xs-flat_85957": "Carlo Donà Flat Tweezers, Extra Small",
    "https://hotglasscolor.com/products/carlo-dona-tweezers-sm-flat": "Carlo Donà Flat Tweezers, Small",
+   "https://hotglasscolor.com/products/glass-scoring-knife-speedysharp": "Glass Scoring Knife SpeedySharp",
    "https://hotglasscolor.com/products/wide-flat-masher-large": "Jasen Johnsen Wide Flat Masher, Lg",
    "https://hotglasscolor.com/products/inside-sculpting-tool-2-ball-copy": "Jasen Johnsen Inside Sculpting Tool - 2\" Ball",
+   "https://hotglasscolor.com/products/c-dona-diamond-shears-130mm": "Carlo Donà Diamond Shears, 130mm",
+   "https://hotglasscolor.com/products/c-dona-soffietta-sm-bent-puffer": "Carlo Donà Bent Soffietta, 100mmx85mm",
    "https://hotglasscolor.com/products/c-dona-diamond-shears-80mm-sm": "Carlo Donà Diamond Shears, 80mm",
    "https://hotglasscolor.com/products/paddle-dry-lv-4-x-20-2": "Leviathan GlassWorks Paddle - Dry - LV - 4\" x 20\"",
    "https://hotglasscolor.com/products/fume-sprayer-7ff0000-1082417716": "Fume Sprayer",
-   "https://hotglasscolor.com/products/carlo-dona-tweezers-xs-flat_85957": "Carlo Donà Flat Tweezers, Extra Small",
-   "https://hotglasscolor.com/products/glass-scoring-knife-speedysharp": "Glass Scoring Knife SpeedySharp",
-   "https://hotglasscolor.com/products/c-dona-diamond-shears-130mm": "Carlo Donà Diamond Shears, 130mm",
-   "https://hotglasscolor.com/products/c-dona-soffietta-sm-bent-puffer": "Carlo Donà Bent Soffietta, 100mmx85mm",
+   "https://hotglasscolor.com/products/c-dona-straight-shears-80mm-st": "Carlo Donà Straight Shears, 80mm",
    "https://hotglasscolor.com/products/jacks-large": "Jasen Johnsen Jacks, Large",
+   "https://hotglasscolor.com/products/bc-metalworking-lampworking-jacks": "BC Metalworking Jacks, Lampworking",
    "https://hotglasscolor.com/products/leviathan-glassworks-loading-sleeves-6-x-24": "Leviathan GlassWorks Loading Sleeve, 6\" x 24\"",
+   "https://hotglasscolor.com/products/bc-metalworking-tweezers-large": "BC Metalworking Tweezers, Large",
    "https://hotglasscolor.com/products/carlo-dona-crimp-tweezers-fuin": "Carlo Dona Crimp Tweezers, Fuin",
    "https://hotglasscolor.com/products/carlo-dona-blowpipe-14x-22x-1400mm_85952": "Carlo Donà Blowpipe, 14x 22x 1400mm",
    "https://hotglasscolor.com/products/paddle-dry-lv-5-x-20": "Leviathan GlassWorks Paddle - Dry - LV - 5\" x 20\"",
    "https://hotglasscolor.com/products/paddle-dry-lv-3-x-16": "Leviathan GlassWorks Paddle - Dry - LV - 3\" x 16\"",
    "https://hotglasscolor.com/products/titanium-no-scratch-glass-pen": "Titanium No Scratch Glass Pen",
-   "https://hotglasscolor.com/products/c-dona-straight-shears-80mm-st": "Carlo Donà Straight Shears, 80mm",
    "https://hotglasscolor.com/products/c-dona-soffietta-lg-bent-puffer": "Carlo Donà Bent Cup Soffietta, 80mmx90mm",
    "https://hotglasscolor.com/products/carlo-dona-revere-jacks": "Carlo Donà Revere Jacks",
    "https://hotglasscolor.com/products/carlo-dona-morise-roller-sm_85938": "Carlo Donà Roller - Morise, Small",
    "https://hotglasscolor.com/products/morise-roller-large-carlo-dona": "Carlo Donà Roller - Morise, Large",
-   "https://hotglasscolor.com/products/bc-metalworking-tweezers-large": "BC Metalworking Tweezers, Large",
    "https://hotglasscolor.com/products/paddle-dry-lv-3-x-18": "Leviathan GlassWorks Paddle - Dry - LV - 3\" x 18\"",
    "https://hotglasscolor.com/products/carlo-dona-bent-caliper-lg": "Carlo Donà, Bent Caliper",
    "https://hotglasscolor.com/products/carlo-dona-tweezers-md-convex_85940": "Carlo Donà Convex Tweezers, Medium",
@@ -1380,6 +1383,7 @@
    "https://hotglasscolor.com/products/red-hot-metal-rakov-murrini-pulling-shears": "Red Hot Metal Penny Puller Shears",
    "https://hotglasscolor.com/products/leviathan-glassworks-loading-sleeves-5-x-20": "Leviathan GlassWorks Loading Sleeve, 5\" x 20\"",
    "https://hotglasscolor.com/products/carlo-dona-blowpipe-17x30x1450mm_85945": "Carlo Donà Blowpipe, 17x30x1450mm",
+   "https://hotglasscolor.com/products/r-r-r-hose-grip-handle-add-on-for-punty": "R.R.R. Hose Grip Handle- Add on for Punty",
    "https://hotglasscolor.com/products/r-r-r-3-4-hollow-punty-step-down": "R.R.R. 3/4\" Hollow Punty- Step Down",
    "https://hotglasscolor.com/products/paddle-dry-lv-6-x-24": "Leviathan GlassWorks Paddle - Dry - LV - 6\" x 24\"",
    "https://hotglasscolor.com/products/c-dona-jacks-large-800024c0-1704391322": "Carlo Donà Jacks, Large",
@@ -1389,16 +1393,17 @@
    "https://hotglasscolor.com/products/cork-pad-rounded-3x5": "Leviathan GlassWorks Cork Pad, 3\"x5\" - Rounded",
    "https://hotglasscolor.com/products/c-dona-dmnd-shears-80mm-english": "Carlo Donà Diamond Shears, 80mm - English Style",
    "https://hotglasscolor.com/products/c-dona-tweezer-waffle-masher": "Carlo Donà Tweezer, Waffle Masher",
-   "https://hotglasscolor.com/products/bc-metalworking-lampworking-jacks": "BC Metalworking Jacks, Lampworking",
+   "https://hotglasscolor.com/products/fine-ridge-crimp-tweezer": "Jasen Johnsen Fine Ridge Crimp Tweezer",
    "https://hotglasscolor.com/products/c-dona-jacks-medium-cup": "Carlo Donà Cup Jacks, Medium",
    "https://hotglasscolor.com/products/bc-metalworking-crimp-tweezers-rose": "BC Metalworking Crimp Tweezers, Rose",
    "https://hotglasscolor.com/products/bc-metalworking-tweezers-small": "BC Metalworking Tweezers, Small",
-   "https://hotglasscolor.com/products/r-r-r-hose-grip-handle-add-on-for-punty": "R.R.R. Hose Grip Handle- Add on for Punty",
    "https://hotglasscolor.com/products/paddle-dry-lv-4-x-24": "Leviathan GlassWorks Paddle - Dry - LV - 4\" x 24\"",
    "https://hotglasscolor.com/products/paddle-dry-lv-3-x-20": "Leviathan GlassWorks Paddle - Dry - LV - 3\" x 20\"",
    "https://hotglasscolor.com/products/cork-muffs-9x6x2-round-800021b8-1520560726": "Leviathan GlassWorks Cork Pads, 6\"x9\"x2\" - Round",
    "https://hotglasscolor.com/products/carlo-dona-straight-caliper-sm": "Carlo Donà, Straight Caliper",
    "https://hotglasscolor.com/products/c-dona-convex-tweezer-xsml-8000245e-1682439484": "Carlo Donà Convex Tweezer, Extra Small",
+   "https://hotglasscolor.com/products/carlo-dona-fin-mold-sm-copy": "Carlo Donà Fin Mold, Medium",
+   "https://hotglasscolor.com/products/carlo-dona-fin-mold-xsm-copy": "Carlo Donà Fin Mold, Small",
    "https://hotglasscolor.com/products/carlo-dona-bent-soffietta-lg-copy": "Carlo Donà Fin Mold, Extra Small",
    "https://hotglasscolor.com/products/amazing-glass-cutter": "Amazing Glass Cutter",
    "https://hotglasscolor.com/products/insulation-blanket-ceramic-fiber_81410": "Insulation Blanket - Ceramic Fiber",
@@ -1406,7 +1411,6 @@
    "https://hotglasscolor.com/products/c-dona-straight-shears-140mm-st": "Carlo Donà Straight Shears 140mm",
    "https://hotglasscolor.com/products/c-dona-straight-shears-160mm-st": "Carlo Donà Straight Shears 160mm",
    "https://hotglasscolor.com/products/c-dona-crimp-twzr-flat-narrow": "Carlo Donà Crimp Tweezers - Flat Narrow",
-   "https://hotglasscolor.com/products/fine-ridge-crimp-tweezer": "Jasen Johnsen Fine Ridge Crimp Tweezer",
    "https://hotglasscolor.com/products/carlo-dona-crimp-tweezers-rose-petal-sm_86810": "Carlo Donà Crimp Tweezers - Rose Petal, Small",
    "https://hotglasscolor.com/products/c-dona-fin-mold-large": "Carlo Donà Fin Mold, Large",
    "https://hotglasscolor.com/products/c-dona-crimp-twzr-coppo": "Carlo Donà Crimp Tweezers - Coppo",
@@ -1426,12 +1430,10 @@
    "https://hotglasscolor.com/products/carlo-dona-jacks-md": "Carlo Donà Jacks, Medium",
    "https://hotglasscolor.com/products/carlo-dona-tweezers-lg-convex_85982": "Carlo Donà Convex Tweezers, Large",
    "https://hotglasscolor.com/products/carlo-dona-straight-soffietta-lino": "Carlo Donà Lino's Straight Soffietta 45mmx52mm",
-   "https://hotglasscolor.com/products/carlo-dona-fin-mold-sm-copy": "Carlo Donà Fin Mold, Medium",
-   "https://hotglasscolor.com/products/carlo-dona-fin-mold-xsm-copy": "Carlo Donà Fin Mold, Small",
    "https://hotglasscolor.com/products/punty-rod-12": "Punty Rod 1/2 \"",
    "https://hotglasscolor.com/products/tongs-small": "Tongs - Small",
    "https://hotglasscolor.com/products/amazing-glass-cutter-replacement-wheel-kit": "Amazing Glass Cutter - Replacement Wheel Kit",
-   "https://hotglasscolor.com/products/c-dona-tagliol-lrg-rnd-wood": "Carlo Donà Round Tagliol w/ Wood Handle, Large",
+   "https://hotglasscolor.com/products/c-dona-tagliol-lrg-rnd-wood": "Carlo Donà Round Tagliol with Wood Handle, Large",
    "https://hotglasscolor.com/products/carlo-dona-cup-jacks": "Carlo Donà Cup Jacks, Small",
    "https://hotglasscolor.com/products/carlo-dona-parchoffi-md-round-handle": "Carlo Donà Parchoffi, Md- Round Handle",
    "https://hotglasscolor.com/products/tweezers-jacks-jasen-johnsen": "Jasen Johnsen Jack Tweezers",
@@ -1440,6 +1442,7 @@
    "https://hotglasscolor.com/products/red-hot-metal-mini-taglio": "Red Hot Metal Mini Taglio",
    "https://hotglasscolor.com/products/red-hot-metal-pi-divider": "Red Hot Metal Pi Divider",
    "https://hotglasscolor.com/products/angled-feather-crimp-tweezer": "Jasen Johnsen Angled Feather Crimp Tweezer",
+   "https://hotglasscolor.com/products/c-dona-jacks-medium-round": "Carlo Donà Round Jacks, Medium",
    "https://hotglasscolor.com/products/bc-metalworking-jacks-medium": "BC Metalworking Jacks, Medium",
    "https://hotglasscolor.com/products/bc-metalworking-jacks-large": "BC Metalworking Jacks, Large",
    "https://hotglasscolor.com/products/carlo-dona-scale-roller-small-snake": "Carlo Donà Roller - Snake Scale, Small",
@@ -1468,6 +1471,7 @@
    "https://hotglasscolor.com/products/c-dona-tagliol-sml-sqr-steel": "Carlo Donà Square Tagliol w/ Steel Handle, Small",
    "https://hotglasscolor.com/products/c-dona-crimp-twzr-lined-narrow": "Carlo Donà Crimp Tweezers - Lined, Narrow",
    "https://hotglasscolor.com/products/carlo-dona-jacks-sm_85951": "Carlo Donà Jacks, Small",
+   "https://hotglasscolor.com/products/coarse-ridge-crimp-tweezer": "Jasen Johnsen Coarse Ridge Crimp Tweezer",
    "https://hotglasscolor.com/products/carlo-dona-crimp-teewzers-rose-petal-lg_86809": "Carlo Donà Crimp Tweezers - Rose Petal, Large",
    "https://hotglasscolor.com/products/c-dona-duckbill-shear-80mm-st": "Carlo Donà Duckbill Shears, 80mm",
    "https://hotglasscolor.com/products/carlo-dona-duckbill-shears-lg-st-handle": "Carlo Donà Duckbill Shears, 95mm",
@@ -1475,7 +1479,6 @@
    "https://hotglasscolor.com/products/red-hot-metal-long-taglio": "Red Hot Metal Long Taglio",
    "https://hotglasscolor.com/products/c-dona-soffietta-straight-cup-l": "Carlo Donà Straight Cup Soffietta, 80mmx90mm",
    "https://hotglasscolor.com/products/c-dona-flat-tweezer-xl": "Carlo Donà Flat Tweezer, Extra Large",
-   "https://hotglasscolor.com/products/c-dona-jacks-medium-round": "Carlo Donà Round Jacks, Medium",
    "https://hotglasscolor.com/products/carlo-dona-scale-roller-small-salmon": "Carlo Donà Roller - Salmon Scale, Small",
    "https://hotglasscolor.com/products/carlo-dona-scale-roller-large-snake": "Carlo Donà Roller - Snake Scale, Large",
    "https://hotglasscolor.com/products/carlo-dona-crimp-tweezer-spoons-35mm": "Carlo Donà Crimp Tweezer Spoons 35mm",
@@ -1520,7 +1523,6 @@
    "https://hotglasscolor.com/products/carlo-dona-parchoffi-lg-round-handle_85981": "Carlo Donà Parchoffi, Lg- Round Handle",
    "https://hotglasscolor.com/products/red-hot-metal-parchoffi-hinge-square-back-wood_85996": "Red Hot Metal Parcioffi Hinge, Square Back with Wood Sticks",
    "https://hotglasscolor.com/products/carlo-dona-duckbill-shears-130mm-st-handle_86788": "Carlo Donà Duckbill Shears, 130mm",
-   "https://hotglasscolor.com/products/coarse-ridge-crimp-tweezer": "Jasen Johnsen Coarse Ridge Crimp Tweezer",
    "https://hotglasscolor.com/products/carlo-dona-flat-tweezers-med": "Carlo Donà Flat Tweezers, Medium",
    "https://hotglasscolor.com/products/c-dona-tagliol-sml-rnd-steel": "Carlo Donà Round Tagliol w/ Steel Handle, Small"
   }
@@ -1937,8 +1939,8 @@
   }
  },
  "https://hotglasscolor.com/collections/optic-molds": {
-  "etag": "W/\"page_cache:83338952997:ProductListController:5e5380433d188bfd7d66d81048f4aae1\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"sfr:computation:v2:812eba6d395291fbd104c78b8e99003d797c17fbfb75dea1ff3e97dec0a53aa1\"",
+  "checked": "2026-12-09",
   "items": {
    "https://hotglasscolor.com/products/4-in-1-optic-mold": "4-in-1 Optic Mold",
    "https://hotglasscolor.com/products/optic-mold-multi-wwood-base": "Optic Mold Multi with wood base",
@@ -1977,8 +1979,8 @@
   }
  },
  "https://hotglasscolor.com/collections/pineapple-molds": {
-  "etag": "W/\"page_cache:83338952997:ProductListController:1549094aa1242d3cf799412f1f3eccdb\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"sfr:computation:v2:66fa7b642da72fb1bda0c49a04b98f84abb034cd579d7c55dedb8617eddc43e5\"",
+  "checked": "2026-12-09",
   "items": {
    "https://hotglasscolor.com/products/pineapple-mold-sm": "Carlo Donà Pineapple Mold, 52mm x 90mm- Sm",
    "https://hotglasscolor.com/products/mold-pineapple-md-60-x-100-carlo-dona": "Carlo Donà Pineapple Mold, 60mm x 100mm- Md",
@@ -1989,8 +1991,8 @@
   }
  },
  "https://hotglasscolor.com/collections/pipes-punties": {
-  "etag": "W/\"page_cache:83338952997:ProductListController:6acacdff5e15c7b0f4c252721a9d7565\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"sfr:computation:v2:cb6537c814012e41197b8412fd0c3da83dcfc152429c90f5815abdcead2fcbac\"",
+  "checked": "2026-12-09",
   "items": {
    "https://hotglasscolor.com/products/r-r-r-knurled-handle-add-on-for-punty": "R.R.R. Knurled Handle- Add on for Punty",
    "https://hotglasscolor.com/products/r-r-r-hose-grip-handle-add-on-for-punty": "R.R.R. Hose Grip Handle- Add on for Punty",
@@ -2379,8 +2381,8 @@
   "checked": "2026-10-20"
  },
  "https://jakobssonsweden.com/molds-and-tools-for-hot-glassblowing/blowing-pipes-and-punties/": {
-  "modified": "Tue, 20 Oct 2026 20:21:53 GMT",
-  "checked": "2026-10-20",
+  "modified": "Wed, 09 Dec 2026 16:21:10 GMT",
+  "checked": "2026-12-09",
   "items": {
    "https://jakobssonsweden.com/": "",
    "https://jakobssonsweden.com/molds-and-tools-for-hot-glassblowing/": "Molds and tools",
@@ -2399,8 +2401,8 @@
   "text": "d97ac64c2d95"
  },
  "https://jakobssonsweden.com/molds-and-tools-for-hot-glassblowing/other-tools/": {
-  "modified": "Wed, 21 Oct 2026 05:29:34 GMT",
-  "checked": "2026-10-20",
+  "modified": "Wed, 09 Dec 2026 16:21:15 GMT",
+  "checked": "2026-12-09",
   "items": {
    "https://jakobssonsweden.com/": "",
    "https://jakobssonsweden.com/molds-and-tools-for-hot-glassblowing/": "Molds and tools",
@@ -2423,8 +2425,8 @@
   "text": "5739bad51f15"
  },
  "https://jakobssonsweden.com/molds-and-tools-for-hot-glassblowing/wooden-blocks/": {
-  "modified": "Tue, 20 Oct 2026 20:07:23 GMT",
-  "checked": "2026-10-20",
+  "modified": "Wed, 09 Dec 2026 16:21:26 GMT",
+  "checked": "2026-12-09",
   "items": {
    "https://jakobssonsweden.com/": "",
    "https://jakobssonsweden.com/molds-and-tools-for-hot-glassblowing/": "Molds and tools",
@@ -2446,8 +2448,8 @@
   "text": "eb49cea23d23"
  },
  "https://jakobssonsweden.com/molds-and-tools-for-hot-glassblowing/wooden-molds/": {
-  "modified": "Tue, 20 Oct 2026 20:21:53 GMT",
-  "checked": "2026-10-20",
+  "modified": "Wed, 09 Dec 2026 16:21:27 GMT",
+  "checked": "2026-12-09",
   "items": {
    "https://jakobssonsweden.com/": "",
    "https://jakobssonsweden.com/molds-and-tools-for-hot-glassblowing/": "Molds and tools",
@@ -2554,8 +2556,8 @@
   "checked": "2026-10-20"
  },
  "https://lakewpgglassworks.ca/tools": {
-  "etag": "W/\"f57dd85d673f999ae3899df7c12bdfc7--gzip\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"74daf259f3c783354e816f25afb9c590--gzip\"",
+  "checked": "2026-12-09",
   "items": {
    "https://lakewpgglassworks.ca/tools/p/the-haven-vessel-8drz9": "Standard Workhorse Blowpipe",
    "https://lakewpgglassworks.ca/tools/p/the-haven-vessel-8drz9-cepp5": "Standard Workhorse Punty"
@@ -2760,7 +2762,7 @@
   "checked": "2026-10-20"
  },
  "https://marukotools.com/cup-jacks.html": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://marukotools.com/": "",
    "https://marukotools.com/about.html": "About",
@@ -2782,7 +2784,7 @@
   "text": "1aac47aa0160"
  },
  "https://marukotools.com/goblet-jacks.html": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://marukotools.com/": "",
    "https://marukotools.com/about.html": "About",
@@ -2806,7 +2808,7 @@
  "https://marukotools.com/productsprice.html": {
   "etag": "\"15e32-652e06f15bc34\"",
   "modified": "Thu, 28 May 2026 13:09:10 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://marukotools.com/": "",
    "https://marukotools.com/about.html": "About",
@@ -2827,7 +2829,7 @@
   "text": "049b477db906"
  },
  "https://marukotools.com/standard-jacks.html": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://marukotools.com/": "",
    "https://marukotools.com/about.html": "About",
@@ -2849,7 +2851,7 @@
   "text": "c5bb6dac8399"
  },
  "https://marukotools.com/tweezers.html": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://marukotools.com/": "",
    "https://marukotools.com/about.html": "About",
@@ -2871,8 +2873,9 @@
   "text": "5fb1fd817bd1"
  },
  "https://products.steinertindustries.com/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
+   "https://products.steinertindustries.com/delrin-end-for-standard-punty-rods/": "",
    "https://products.steinertindustries.com/4-3-14b-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/3-8-collet-only-for-lawn-art-pipe-extra-made-to-order/": "",
    "https://products.steinertindustries.com/n4-5-r-12b-optic-mold-for-glassblowing/": "",
@@ -2900,6 +2903,7 @@
    "https://products.steinertindustries.com/1-5-large-head-series-blowpipe-with-0-875-shaft/": "",
    "https://products.steinertindustries.com/12-5-8b-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/12-4-24b-optic-mold-for-glassblowing/": "",
+   "https://products.steinertindustries.com/n3-5-20ba-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/9-9-6b-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/n3-5-20b-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/vacuum-plate-for-paperweights-quote-and-made-per-order-unavailable/": "",
@@ -2921,7 +2925,6 @@
    "https://products.steinertindustries.com/1-extra-light-series-blowpipe/": "",
    "https://products.steinertindustries.com/36-glass-grinder-made-to-order/": "",
    "https://products.steinertindustries.com/impression-plate-9-second-side/": "",
-   "https://products.steinertindustries.com/3-marble-and-paperweight-block-unavailable/": "",
    "https://products.steinertindustries.com/impression-plate-4-second-side/": "",
    "https://products.steinertindustries.com/0-875-match-2-punty-rod/": "",
    "https://products.steinertindustries.com/stop-collar-for-standard-blowpipes-specify-shaft-size-in-notes/": "",
@@ -2938,13 +2941,13 @@
    "https://products.steinertindustries.com/threading-wheel-bearing/": "",
    "https://products.steinertindustries.com/4-12-12b-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/iron-cane-marver/": "",
-   "https://products.steinertindustries.com/6-5-32b-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/12-3-16a-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/slide-on-mouthpiece-no-returns-no-exchange/": "",
+   "https://products.steinertindustries.com/6-5-32b-optic-mold-for-glassblowing/": "",
+   "https://products.steinertindustries.com/n3-12ba-open-bottom-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/1-light-line-series-blowpipe/": "",
    "https://products.steinertindustries.com/standard-put-away-tongs-made-to-order-currently-not-available/": "",
    "https://products.steinertindustries.com/0-75-hollow-punty-rod/": "",
-   "https://products.steinertindustries.com/2-5-marble-and-paperweight-block-unavailable/": "",
    "https://products.steinertindustries.com/1-5-large-head-series-blowpipe-with-1-shaft/": "",
    "https://products.steinertindustries.com/30-grinding-wheel-only-made-to-order/": "",
    "https://products.steinertindustries.com/36-grinding-wheel-only-made-to-order/": "",
@@ -2954,9 +2957,7 @@
    "https://products.steinertindustries.com/threading-wheel/": "",
    "https://products.steinertindustries.com/9-6-8b-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/aluminum-cane-marver/": "",
-   "https://products.steinertindustries.com/glass-crusher-per-quote-currently-not-available/": "",
    "https://products.steinertindustries.com/4-8-18b-optic-mold-for-glassblowing/": "",
-   "https://products.steinertindustries.com/gift-certificate/": "",
    "https://products.steinertindustries.com/2-large-head-series-blowpipe-with-0-875-shaft/": "",
    "https://products.steinertindustries.com/n4-5-12b-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/0-5-solid-punty-rod/": "",
@@ -2969,13 +2970,11 @@
    "https://products.steinertindustries.com/b6-bead-mold-for-lampworking-discontinued-price/": "",
    "https://products.steinertindustries.com/4-15-5a-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/18-8a-optic-mold-for-glassblowing/": "",
-   "https://products.steinertindustries.com/4-5-6b-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/impression-plate-2/": "",
    "https://products.steinertindustries.com/b11-bead-mold-for-lampworking-discontinued-price/": "",
-   "https://products.steinertindustries.com/3-5-marble-and-paperweight-block-unavailable/": "",
+   "https://products.steinertindustries.com/21-1-24b-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/1-bit-iron/": "",
    "https://products.steinertindustries.com/2-0-aluminum-puffer-cone-only/": "",
-   "https://products.steinertindustries.com/12-5-1-28b-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/6-9-20a-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/impression-plate-3-second-side/": "",
    "https://products.steinertindustries.com/4-13-8a-optic-mold-for-glassblowing/": "",
@@ -2989,9 +2988,6 @@
    "https://products.steinertindustries.com/7-15a-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/1-0-blowpipe-hose-extension-for-large-head-blowpipe-with-1-0-shaft-no-returns-no-exchange/": "",
    "https://products.steinertindustries.com/4-9-10b-optic-mold-for-glassblowing/": "",
-   "https://products.steinertindustries.com/10-tagliol-paddle-unavailable/": "",
-   "https://products.steinertindustries.com/2-marble-and-paperweight-block-unavailable/": "",
-   "https://products.steinertindustries.com/delrin-end-for-standard-punty-rods/": "",
    "https://products.steinertindustries.com/8-tagliol-paddle/": "",
    "https://products.steinertindustries.com/4-marble-and-paperweight-block/": "",
    "https://products.steinertindustries.com/6-4-8b-optic-mold-for-glassblowing/": "",
@@ -3013,12 +3009,11 @@
    "https://products.steinertindustries.com/4-4-10a-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/mini-blowpipe-for-lampworking-unavailable/": "",
    "https://products.steinertindustries.com/9-3-18b-optic-mold-for-glassblowing/": "",
+   "https://products.steinertindustries.com/9-7a-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/1-2-collet-only-for-lawn-art-pipe-extra-made-to-order/": "",
    "https://products.steinertindustries.com/mouthpiece-for-large-head-blowpipes-stainless-steel-specify-id-od-this-is-to-fit-in-notes-price-per-quote/": "",
    "https://products.steinertindustries.com/n3-12b-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/impression-plate-3/": "",
-   "https://products.steinertindustries.com/9-7a-optic-mold-for-glassblowing/": "",
-   "https://products.steinertindustries.com/pipe-brush-unavailable/": "",
    "https://products.steinertindustries.com/grip-for-match-2-punty-rods/": "",
    "https://products.steinertindustries.com/variable-speed-glass-polisher-made-to-order/": "",
    "https://products.steinertindustries.com/1-5-light-line-series-blowpipe/": "",
@@ -3026,6 +3021,7 @@
    "https://products.steinertindustries.com/5-blowpipe-hose-extension-for-non-steinert-blowpipe-with-5-shaft-no-returns-no-exchange/": "",
    "https://products.steinertindustries.com/4-17-16a-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/12-1-8b-optic-mold-for-glassblowing/": "",
+   "https://products.steinertindustries.com/n3d-12ba-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/s3-24a-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/3-0-aluminum-puffer/": "",
    "https://products.steinertindustries.com/b2-bead-mold-for-lampworking-discontinued-price/": "",
@@ -3038,7 +3034,6 @@
    "https://products.steinertindustries.com/9-2-12a-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/impression-plate-7-second-side/": "",
    "https://products.steinertindustries.com/7-14a-optic-mold-for-glassblowing/": "",
-   "https://products.steinertindustries.com/n3-d-12b-optic-mold-for-glassblowing/": "",
    "https://products.steinertindustries.com/impression-plate-4/": "",
    "https://products.steinertindustries.com/impression-plate-2-second-side/": "",
    "https://products.steinertindustries.com/lawn-art-pipe-with-1-2-collet-made-to-order/": ""
@@ -3107,8 +3102,8 @@
   }
  },
  "https://spiralarts.com/collections/tools-for-the-hot-shop": {
-  "etag": "W/\"page_cache:9497986:ProductListController:2114a713c714f745dd90374fe40dbcce\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"sfr:computation:v2:2e4801c0c8e49c3338714048c9b5dd2e2d69942dd44e1bedec09fd050dd5375c\"",
+  "checked": "2026-12-09",
   "items": {
    "https://spiralarts.com/products/casting-ladel": "Casting Ladle",
    "https://spiralarts.com/products/charging-shovel": "Charging Shovel",
@@ -3122,12 +3117,12 @@
  },
  "https://spiralarts.com/products.json": {
   "etags": [
-   "W/\"page_cache:9497986:ProductListController:48197f8480d48bf96e1d1286614bedd8\""
+   "W/\"sfr:computation:v2:cbe7050ba599091566cb9a812cb8e4b1fbea08ea0fb535230da322e012278e3f\""
   ],
-  "checked": "2026-10-20"
+  "checked": "2026-12-09"
  },
  "https://store17682472.company.site/sitemap.xml": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://glasstoolbox.company.site/": "",
    "https://glasstoolbox.company.site/Shear-Sharpening-p536753873": "",
@@ -3234,10 +3229,10 @@
    "https://glasstoolbox.company.site/Merchandise-c41848781": "",
    "https://glasstoolbox.company.site/Services-c146852370": ""
   },
-  "text": "1ab0cc26ae60"
+  "text": "d64397ae8457"
  },
  "https://www.artcoinc.com/essemce_diamond_shears.php": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.artcoinc.com/index.php": "",
    "https://www.artcoinc.com/whats_new.php": "What's New",
@@ -3446,7 +3441,7 @@
   "text": "782fa2334f7d"
  },
  "https://www.artcoinc.com/essemce_duckbill_shears.php": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.artcoinc.com/index.php": "",
    "https://www.artcoinc.com/whats_new.php": "What's New",
@@ -3655,7 +3650,7 @@
   "text": "fdc0c84260af"
  },
  "https://www.artcoinc.com/essemce_ks_shears.php": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.artcoinc.com/index.php": "",
    "https://www.artcoinc.com/whats_new.php": "What's New",
@@ -3864,7 +3859,7 @@
   "text": "e050425e976a"
  },
  "https://www.artcoinc.com/essemce_sh_shears.php": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.artcoinc.com/index.php": "",
    "https://www.artcoinc.com/whats_new.php": "What's New",
@@ -4073,7 +4068,7 @@
   "text": "91519eeaf685"
  },
  "https://www.artcoinc.com/maruko_jacks.php": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.artcoinc.com/index.php": "",
    "https://www.artcoinc.com/whats_new.php": "What's New",
@@ -4282,7 +4277,7 @@
   "text": "1b5c11aae73c"
  },
  "https://www.artcoinc.com/maruko_tweezers.php": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.artcoinc.com/index.php": "",
    "https://www.artcoinc.com/whats_new.php": "What's New",
@@ -4491,7 +4486,7 @@
   "text": "b0f66bccbd25"
  },
  "https://www.bethlehemburners.com/product-category/torches/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.bethlehemburners.com/artist-gallery/": "Artist Gallery",
    "https://www.bethlehemburners.com/news/": "News",
@@ -4521,8 +4516,8 @@
   "text": "435c9e14fd35"
  },
  "https://www.blockheadtools.com/blocks": {
-  "etag": "W/\"ebaa3731519aa1d66d20d6813867a7b9--gzip\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"2bb8bf68e8b4d38a208681b78e2d40a8--gzip\"",
+  "checked": "2026-12-09",
   "items": {
    "https://www.blockheadtools.com/blocks/basic": "Basic Blocks",
    "https://www.blockheadtools.com/blocks/student": "Student Blocks",
@@ -4534,8 +4529,8 @@
   }
  },
  "https://www.blockpartymolds.com/shop": {
-  "etag": "W/\"6fe87a25b75dabd15147433f92d0d17b--gzip\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"f162ce43b5dc90a46c2809905e345ecf--gzip\"",
+  "checked": "2026-12-09",
   "items": {
    "https://www.blockpartymolds.com/shop/p/16-block": "16 block",
    "https://www.blockpartymolds.com/shop/p/6-paddle": "6\" paddle",
@@ -4553,7 +4548,7 @@
   }
  },
  "https://www.carlodona.com/en/compass/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.carlodona.com/en/home-2/": "Carlo Donà",
    "https://www.carlodona.com/en/company-profile/": "Company Profile",
@@ -4594,7 +4589,7 @@
   "text": "b26c366f2e6e"
  },
  "https://www.carlodona.com/en/coppo-2/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.carlodona.com/en/home-2/": "Carlo Donà",
    "https://www.carlodona.com/en/company-profile/": "Company Profile",
@@ -4635,7 +4630,7 @@
   "text": "4c4672657fa3"
  },
  "https://www.carlodona.com/en/crimps/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.carlodona.com/en/home-2/": "Carlo Donà",
    "https://www.carlodona.com/en/company-profile/": "Company Profile",
@@ -4687,7 +4682,7 @@
   "text": "598a7ac1610a"
  },
  "https://www.carlodona.com/en/diamond-shears/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.carlodona.com/en/home-2/": "Carlo Donà",
    "https://www.carlodona.com/en/company-profile/": "Company Profile",
@@ -4731,7 +4726,7 @@
   "text": "d43c26309703"
  },
  "https://www.carlodona.com/en/jacks/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.carlodona.com/en/home-2/": "Carlo Donà",
    "https://www.carlodona.com/en/company-profile/": "Company Profile",
@@ -4782,7 +4777,7 @@
   "text": "38cf6ef589d7"
  },
  "https://www.carlodona.com/en/lampworking/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.carlodona.com/en/home-2/": "Carlo Donà",
    "https://www.carlodona.com/en/company-profile/": "Company Profile",
@@ -4958,7 +4953,7 @@
   "text": "7a066ea0b894"
  },
  "https://www.carlodona.com/en/optical-molds/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.carlodona.com/en/home-2/": "Carlo Donà",
    "https://www.carlodona.com/en/company-profile/": "Company Profile",
@@ -4993,7 +4988,7 @@
   "text": "35a131241b53"
  },
  "https://www.carlodona.com/en/pacioffi-2/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.carlodona.com/en/home-2/": "Carlo Donà",
    "https://www.carlodona.com/en/company-profile/": "Company Profile",
@@ -5031,7 +5026,7 @@
   "text": "1b35bd65e9e6"
  },
  "https://www.carlodona.com/en/pineapple-molds/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.carlodona.com/en/home-2/": "Carlo Donà",
    "https://www.carlodona.com/en/company-profile/": "Company Profile",
@@ -5068,7 +5063,7 @@
   "text": "48abceca8861"
  },
  "https://www.carlodona.com/en/pipes-and-props/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.carlodona.com/en/home-2/": "Carlo Donà",
    "https://www.carlodona.com/en/company-profile/": "Company Profile",
@@ -5110,7 +5105,7 @@
   "text": "75f50592b9e9"
  },
  "https://www.carlodona.com/en/puffers/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.carlodona.com/en/home-2/": "Carlo Donà",
    "https://www.carlodona.com/en/company-profile/": "Company Profile",
@@ -5149,7 +5144,7 @@
   "text": "323793c83112"
  },
  "https://www.carlodona.com/en/punty/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.carlodona.com/en/home-2/": "Carlo Donà",
    "https://www.carlodona.com/en/company-profile/": "Company Profile",
@@ -5186,7 +5181,7 @@
   "text": "a0eab93533c6"
  },
  "https://www.carlodona.com/en/stamps/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.carlodona.com/en/home-2/": "Carlo Donà",
    "https://www.carlodona.com/en/company-profile/": "Company Profile",
@@ -5228,7 +5223,7 @@
   "text": "5b23fd7c3269"
  },
  "https://www.carlodona.com/en/straight-shears/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.carlodona.com/en/home-2/": "Carlo Donà",
    "https://www.carlodona.com/en/company-profile/": "Company Profile",
@@ -5273,7 +5268,7 @@
   "text": "96a8221386fa"
  },
  "https://www.carlodona.com/en/tagliol/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.carlodona.com/en/home-2/": "Carlo Donà",
    "https://www.carlodona.com/en/company-profile/": "Company Profile",
@@ -5308,7 +5303,7 @@
   "text": "9be643c03710"
  },
  "https://www.carlodona.com/en/tweezers/": {
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.carlodona.com/en/home-2/": "Carlo Donà",
    "https://www.carlodona.com/en/company-profile/": "Company Profile",
@@ -5343,8 +5338,8 @@
   "text": "61e4ab990250"
  },
  "https://www.correllglassstudio.com/casting-ladles": {
-  "etag": "W/\"de2efcf35cc1419eb4f1c95603d3815d\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"2840a2141cef3f9959e70026f5b2c928\"",
+  "checked": "2026-12-09",
   "items": {
    "https://www.correllglassstudio.com": "HOME",
    "https://www.correllglassstudio.com/about-the-burners": "About The Burners",
@@ -5372,8 +5367,8 @@
   "text": "c3daa639e525"
  },
  "https://www.correllglassstudio.com/cork-paddles": {
-  "etag": "W/\"8d10581785f98bdec6d41a33ce4e5a91\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"0fd556ce448197abf9323f9044e3d0d8\"",
+  "checked": "2026-12-09",
   "items": {
    "https://www.correllglassstudio.com": "HOME",
    "https://www.correllglassstudio.com/about-the-burners": "About The Burners",
@@ -5401,8 +5396,8 @@
   "text": "ba246bd95bfe"
  },
  "https://www.correllglassstudio.com/ferros-and-ferriti": {
-  "etag": "W/\"716a703696b1dbf492c4955cf677ecf0\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"4e3e4a7903706238335a1aa966073595\"",
+  "checked": "2026-12-09",
   "items": {
    "https://www.correllglassstudio.com": "HOME",
    "https://www.correllglassstudio.com/about-the-burners": "About The Burners",
@@ -5430,8 +5425,8 @@
   "text": "9635484069ad"
  },
  "https://www.correllglassstudio.com/garage-tools": {
-  "etag": "W/\"3546f8fe087d08867ec57a751ec48a60\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"562c5bd28ef2d22fd54c844b2fbb89a4\"",
+  "checked": "2026-12-09",
   "items": {
    "https://www.correllglassstudio.com": "HOME",
    "https://www.correllglassstudio.com/about-the-burners": "About The Burners",
@@ -5459,8 +5454,8 @@
   "text": "9df375bdb4ef"
  },
  "https://www.correllglassstudio.com/pastorale": {
-  "etag": "W/\"9308f752bedf8e99bac93e8c3580aa5b\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"fc437721f7ff3b74d78b14344c86921d\"",
+  "checked": "2026-12-09",
   "items": {
    "https://www.correllglassstudio.com": "HOME",
    "https://www.correllglassstudio.com/about-the-burners": "About The Burners",
@@ -5488,8 +5483,8 @@
   "text": "1437c0760318"
  },
  "https://www.cuttingedgeprdx.com/diamond-shears": {
-  "etag": "W/\"83d773033c01aa8fed42587b3fde75da--gzip\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"657dfa81adb8510b73615f913c7a4a65--gzip\"",
+  "checked": "2026-12-09",
   "items": {
    "https://www.cuttingedgeprdx.com/diamond-shears/big-diamondbig-combo-btrsc": "Big Diamond/Big Combo",
    "https://www.cuttingedgeprdx.com/diamond-shears/dante-diamond-shears-n2824": "Dante Diamond",
@@ -5498,8 +5493,8 @@
   }
  },
  "https://www.cuttingedgeprdx.com/handy-tools": {
-  "etag": "W/\"3aab93835a3b1840b05eb2c9def5c1e3--gzip\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"e1278835a1d8312b54d0790f003f593b--gzip\"",
+  "checked": "2026-12-09",
   "items": {
    "https://www.cuttingedgeprdx.com/handy-tools/short-tagliol-paddle": "Short Tagliol Paddle",
    "https://www.cuttingedgeprdx.com/handy-tools/mini-tagliol-paddle": "Mini Tagliol Paddle",
@@ -5508,16 +5503,16 @@
   }
  },
  "https://www.cuttingedgeprdx.com/shop-pacioffis": {
-  "etag": "W/\"eaad872929735ac78a65cb0cb91a7677--gzip\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"7c23b626ffeb3a3191ca1b2c44fb6fb9--gzip\"",
+  "checked": "2026-12-09",
   "items": {
    "https://www.cuttingedgeprdx.com/shop-pacioffis/pacioffi-handle": "Parchoffi (aka Pacioffi)",
    "https://www.cuttingedgeprdx.com/shop-pacioffis/cherrywood-pacioffi-rods": "Cherrywood Parcioffi Rods"
   }
  },
  "https://www.cuttingedgeprdx.com/straight-shears": {
-  "etag": "W/\"affbf96b82a7b54106acd7b5f8b8a153--gzip\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"36b83c26a170bd2be01b5011c09bfdba--gzip\"",
+  "checked": "2026-12-09",
   "items": {
    "https://www.cuttingedgeprdx.com/straight-shears/medium-straight-cut-off": "Medium Straight Cut Off",
    "https://www.cuttingedgeprdx.com/straight-shears/small-straight-cut-off": "Small Straight Cut Off",
@@ -5526,8 +5521,8 @@
   }
  },
  "https://www.cuttingedgeprdx.com/trim-shears": {
-  "etag": "W/\"2733dc1f200099d0efcd7ab33d8bf9e3--gzip\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"b3dbeaaab8715b87daf45e2d226164b6--gzip\"",
+  "checked": "2026-12-09",
   "items": {
    "https://www.cuttingedgeprdx.com/trim-shears/duck-bill": "Duck Bill",
    "https://www.cuttingedgeprdx.com/trim-shears/mini-duck-bill": "Mini Duck Bill",
@@ -5536,8 +5531,8 @@
   }
  },
  "https://www.glassworkstoolbench.com/watanabeglasstools": {
-  "etag": "W/\"60e9f99352473940ed1f2b0e5a34d256--gzip\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"89de63273e556e4f0bd4466970de8eed--gzip\"",
+  "checked": "2026-12-09",
   "items": {
    "https://www.glassworkstoolbench.com/watanabeglasstools/p/small-standard-jacks": "7.5\" Standard Jacks",
    "https://www.glassworkstoolbench.com/watanabeglasstools/p/noy9zqk46tb8rsum3q5p3bluudxp8l": "8\" Standard Jacks",
@@ -5546,7 +5541,6 @@
    "https://www.glassworkstoolbench.com/watanabeglasstools/p/cup-jacks": "Cup Jacks",
    "https://www.glassworkstoolbench.com/watanabeglasstools/p/goblet-jacks-1": "Goblet Jacks",
    "https://www.glassworkstoolbench.com/watanabeglasstools/p/goblet-jacks": "Toscana (Tuscan hybrid Cup Jacks)",
-   "https://www.glassworkstoolbench.com/watanabeglasstools/p/square-back-parchoffis": "Square-Back Parchoffis",
    "https://www.glassworkstoolbench.com/watanabeglasstools/p/aqgni7eujuyzkvfcpsyfb5zdqofz22": "Haystack 10.5\" Tweezers",
    "https://www.glassworkstoolbench.com/watanabeglasstools/p/germanmediumdiamondshears": "German Medium Diamond Shears",
    "https://www.glassworkstoolbench.com/watanabeglasstools/p/diamond-shears": "English Diamond Shears",
@@ -5557,8 +5551,8 @@
   }
  },
  "https://www.hobbyglass.com/shop/molds": {
-  "etag": "W/\"7e0c2e5220cb7dab1624e3775deafe8c--gzip\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"4ecdab0c28202a0acadfb6822d317b2d--gzip\"",
+  "checked": "2026-12-09",
   "items": {
    "https://www.hobbyglass.com/shop/p/4-inch-series-round-bottom-molds-hf7cg": "4 inch special, Mezzostampo",
    "https://www.hobbyglass.com/shop/p/8-inch-series-16-point-diamond-mold": "8 inch series, Diamond",
@@ -5572,15 +5566,15 @@
   }
  },
  "https://www.hobbyglass.com/shop/tools": {
-  "etag": "W/\"9efa2a454aa238c27e652dfa403e90f2--gzip\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"3f87f36edd90f46afad17d72b53213a5--gzip\"",
+  "checked": "2026-12-09",
   "items": {
    "https://www.hobbyglass.com/shop/p/murrini-chopper": "Murrini Chopper"
   }
  },
  "https://www.mastersofglass.com/category/hot-shop-accesories": {
-  "etag": "W/\"9edf035fb707e13b05bf9d260ec9e0f5\"",
-  "checked": "2026-10-20",
+  "etag": "W/\"2229742296fa3548b1dd0be456b9d97d\"",
+  "checked": "2026-12-09",
   "items": {
    "https://www.mastersofglass.com/e-shop": "",
    "https://www.mastersofglass.com/category/all-products": "ALL",
@@ -5604,7 +5598,7 @@
    "https://www.mastersofglass.com/payment-methods": "Payment methods",
    "https://www.mastersofglass.com/withdrawal-from-the-contact": "Withdrawal from contract"
   },
-  "text": "79284afe7552"
+  "text": "d2177606e2f3"
  },
  "https://www.protostamps.com/collections/display-stamps-molds": {
   "etag": "W/\"page_cache:60503884003:ProductListController:b9155f552ca0ab88b7a06350879dfca3\"",
@@ -5632,7 +5626,7 @@
  },
  "https://www.toolsforglass.com/Crimps-And-Prunts.html": {
   "modified": "Thu, 11 Jun 2026 15:32:34 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.toolsforglass.com/index.html": "",
    "https://www.toolsforglass.com/Jacks.html": "Jacks",
@@ -5655,7 +5649,7 @@
  },
  "https://www.toolsforglass.com/Jacks.html": {
   "modified": "Thu, 11 Jun 2026 15:31:30 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.toolsforglass.com/index.html": "",
    "https://www.toolsforglass.com/Shears.html": "Shears",
@@ -5678,7 +5672,7 @@
  },
  "https://www.toolsforglass.com/Molds.html": {
   "modified": "Thu, 11 Jun 2026 15:31:36 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.toolsforglass.com/index.html": "",
    "https://www.toolsforglass.com/Jacks.html": "Jacks",
@@ -5701,8 +5695,8 @@
   "text": "538b260491c7"
  },
  "https://www.toolsforglass.com/Other-Cool-Stuff.html": {
-  "modified": "Thu, 11 Jun 2026 15:31:04 GMT",
-  "checked": "2026-10-20",
+  "modified": "Thu, 05 Nov 2026 16:05:26 GMT",
+  "checked": "2026-12-09",
   "items": {
    "https://www.toolsforglass.com/index.html": "",
    "https://www.toolsforglass.com/Jacks.html": "Jacks",
@@ -5722,11 +5716,11 @@
    "https://www.toolsforglass.com/Resources.html": "Resources",
    "https://www.toolsforglass.com/ChainTool.html": "Click here to learn more and see it in action!"
   },
-  "text": "469d1d106ff4"
+  "text": "30a541b48000"
  },
  "https://www.toolsforglass.com/Paddles.html": {
   "modified": "Thu, 11 Jun 2026 15:32:33 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.toolsforglass.com/index.html": "",
    "https://www.toolsforglass.com/Jacks.html": "Jacks",
@@ -5749,7 +5743,7 @@
  },
  "https://www.toolsforglass.com/Parchoffi.html": {
   "modified": "Thu, 11 Jun 2026 15:33:15 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.toolsforglass.com/index.html": "",
    "https://www.toolsforglass.com/Jacks.html": "Jacks",
@@ -5772,7 +5766,7 @@
  },
  "https://www.toolsforglass.com/Puffers.html": {
   "modified": "Thu, 11 Jun 2026 15:31:30 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.toolsforglass.com/index.html": "",
    "https://www.toolsforglass.com/Jacks.html": "Jacks",
@@ -5795,7 +5789,7 @@
  },
  "https://www.toolsforglass.com/Shears.html": {
   "modified": "Thu, 11 Jun 2026 15:32:32 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.toolsforglass.com/index.html": "",
    "https://www.toolsforglass.com/Jacks.html": "Jacks",
@@ -5818,7 +5812,7 @@
  },
  "https://www.toolsforglass.com/Tweezers.html": {
   "modified": "Thu, 11 Jun 2026 15:31:04 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.toolsforglass.com/index.html": "",
    "https://www.toolsforglass.com/Jacks.html": "Jacks",
@@ -5841,7 +5835,7 @@
  },
  "https://www.toolsforglass.com/Wonderblocks.html": {
   "modified": "Thu, 11 Jun 2026 15:30:48 GMT",
-  "checked": "2026-10-20",
+  "checked": "2026-12-09",
   "items": {
    "https://www.toolsforglass.com/index.html": "",
    "https://www.toolsforglass.com/Jacks.html": "Jacks",

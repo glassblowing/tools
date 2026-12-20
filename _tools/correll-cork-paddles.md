@@ -14,7 +14,7 @@ buy:
   url: https://www.correllglassstudio.com/cork-paddles
   note: Order by phone or email
 - vendor: Olympic Color Rods
-  url: https://glasscolor.com/cork-paddles-small-5-x-3
+  url: https://glasscolor.com/cork-paddles-small-3by5
   note: Small, 5" × 3"
 - vendor: Olympic Color Rods
   url: https://glasscolor.com/cork-paddles-round-4
@@ -22,6 +22,6 @@ buy:
 reviews: []
 image: https://glasscolor.com/media/catalog/product/cache/6517c62f5899ad6aa0ba23ceb3eeff97/c/-/c-cork-ov-s.jpg
 image_credit: Olympic Color Rods
-image_source: https://glasscolor.com/cork-paddles-small-5-x-3
+image_source: https://glasscolor.com/cork-paddles-small-3by5
 type: paddles
 ---

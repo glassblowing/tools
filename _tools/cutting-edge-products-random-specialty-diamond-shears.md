@@ -14,4 +14,5 @@ buy:
   url: https://hotglasscolor.com/products/red-hot-metal-random-specialty-diamond-shear
 reviews: []
 type: diamond-shears
+last_checked: 2026-12-08
 ---

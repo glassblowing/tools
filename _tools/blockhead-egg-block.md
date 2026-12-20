@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A block for making egg-shaped paperweights.
 added: 2026-09-30
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Sizes: 4, 5, 6, and 7 cm
   Head: Pacific Northwest bigleaf maple

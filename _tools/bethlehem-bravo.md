@@ -6,7 +6,7 @@ disciplines:
 - flameworking
 summary: A low-pressure, surface-mix stainless steel bench burner with four independent valves. Works with soft glass and boro.
 added: 2026-09-29
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Type: Surface mix, low pressure
   Body: Stainless steel

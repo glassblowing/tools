@@ -6,7 +6,7 @@ disciplines:
 - furnace
 summary: A 4" cast aluminum optic mold with 10 scalloped ribs, closed at the bottom.
 added: 2026-09-30
-last_checked: 2026-10-20
+last_checked: 2026-12-08
 specs:
   Model: 4-9-10B
   Pattern: 10 scalloped ribs

@@ -16,4 +16,5 @@ reviews: []
 image: https://cdn.shopify.com/s/files/1/0626/0424/7272/files/BonsaiShearsStainlessSteelandCarbonSteel_black.jpg?v=1684715727
 image_credit: Jasen Johnsen Glass Tools
 image_source: https://jasenjohnsenglasstools.com/products/bonsai-shears
+last_checked: 2026-12-08
 ---
